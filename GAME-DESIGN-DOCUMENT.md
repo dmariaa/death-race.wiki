@@ -8,7 +8,7 @@ In 1-2 sentences, explain the game as if you were pitching it to potential playe
 
 ## Género
 
-List or describe the game’s genre/genres
+No binario
 
 ## Plataformas
 
