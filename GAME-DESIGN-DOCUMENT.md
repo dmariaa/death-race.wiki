@@ -1,6 +1,6 @@
 ## Análisis del videojuego
 
-Introduce the game. Present information on why this game will be fun, the purpose of the game, what the player does, and so on. This is meant to be a quick analysis of the game and what you can expect from it. Shouldn’t be more than 1-2 paragraphs.
+Death Race es un juego arcade multijugador en el que se apuesta por modernizar uno de los géneros iniciales de la industria. Tomando como referencia clásicos como 'Snake', el jugador podrá dejar una estela que funcionará como barrera para el resto de competidores, aunque está no será la única opción que se le presentará para poder alcanzar la victoria. Libertad y competitividad serán las grandes bases sobre las que se asentará el desarrollo, buscando ofrecer la experiencia más divertida posible.
 
 ## Resumen del juego
 
