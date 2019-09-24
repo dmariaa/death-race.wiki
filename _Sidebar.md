@@ -1,1 +1,0 @@
-[GAME DESIGN DOCUMENT](https://github.com/dmariaa/death-race/wiki/GAME-DESIGN-DOCUMENT)
