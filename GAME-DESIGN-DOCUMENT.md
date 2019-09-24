@@ -2,9 +2,9 @@
 
 Introduce the game. Present information on why this game will be fun, the purpose of the game, what the player does, and so on. This is meant to be a quick analysis of the game and what you can expect from it. Shouldn’t be more than 1-2 paragraphs.
 
-## Resumen de la misión
+## Resumen del juego
 
-In 1-2 sentences, explain the game as if you were pitching it to potential players. This should be very intriguing. It typically includes the title, genre, platform, and brief idea of what the player does or has to overcome.
+En Death Race hasta 4 jugadores se enfrentaran entre ellos con el fin de ganar la copa del campeón. Se trata de un juego arcade competitivo online que estará disponible en ordenador. Circulamos a través del mapa de manera que dejamos estelas contra las que otros jugadores pueden chocar y morir. El juego consta de 2 modos: tablero y circuito (obstáculos por el mapa).
 
 ## Género
 
@@ -16,7 +16,7 @@ En principio, para la única plataforma para la que estaría sería ordenador.
 
 ## Audiencia objetivo
 
-Provide information on the audience the game is targeted to. Add details and information on the intended audience such as their habits, behaviors, likes, and dislikes. Are you targeting your game to a specific age group or perhaps people that enjoy certain genres? Is your intended audience from specific communities or will their locale play a role?
+Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90. A su vez, su componente puramente online, le hace un juego bastante apto para la gran franja de jugadores, las personas entre 16 y 24 años. Por último, podemos decir que los jóvenes jugadores, o aquellas personas que juegan de forma casual a los videojuegos, no serían el público objetivo del mismo. El primero es descartado por el componente violento del título y el segundo debido a que no están acostumbrados a este título podrían sentir rechazo.
 
 ## Historia y personajes
 
@@ -66,6 +66,8 @@ This is the where you start getting more specific on how some of the systems in 
 | Elemento de puntuación | Descripción |
 | :--------------------- | :---------- |
 | List the scoring attribute | Describe how the player obtains this and the benefits. For instance, does getting more points unlock a special level. |
+
+El elemento de puntuación será la estela que deja cada jugador. Trazar una estela mayor dará más puntos al usuario. La desventaja que tiene es que aquellos con una menor estela, tendrán mejores powerups que aquellos con una mayor con el fin de equilibrar el juego.
 
 ### Diseño de los niveles
 
