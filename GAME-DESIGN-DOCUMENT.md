@@ -12,7 +12,7 @@ El videojuego se podría clasificar dentro del género arcade debido a la nula h
 
 ## Plataformas
 
-List or describe the platforms the game will be made for.
+En principio, para la única plataforma para la que estaría sería ordenador.
 
 ## Audiencia objetivo
 
