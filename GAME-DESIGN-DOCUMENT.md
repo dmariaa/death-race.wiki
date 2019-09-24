@@ -8,7 +8,7 @@ In 1-2 sentences, explain the game as if you were pitching it to potential playe
 
 ## Género
 
-No binario
+El videojuego se podría clasificar dentro del género arcade debido a la nula historia que presenta, el ranking de jugadores junto con la puntuación más alta y a que su carácter apuesta por la diversión pura.
 
 ## Plataformas
 
