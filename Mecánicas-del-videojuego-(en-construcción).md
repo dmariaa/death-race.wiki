@@ -19,7 +19,10 @@ Mecánicas de juego:
 * El jugador controla la dirección del vehículo, su velocidad (máxima y mínima, no se puede detener) y la activación/desactivación de power-ups.
 * El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
 * El vehículo que choca contra una estela, explota, y su jugador muere en esta arena.
- 
+* La longitud de la estela determina la puntuación del jugador, el último que queda *vivo* se suma los puntos de todos los jugadores oponentes.
+* En la arena hay trampas y power-ups ocultos. Cada *cierto tiempo (por definir)* se muestran durante *unos segundos (por definir)* las trampas y los power-ups tras los cuales estos se vuelven a ocultar. El vehículo puede recoger un power-up o caer en una trampa esté visible o no.
+* El vehículo que recoge un power-up puede usarlo en esta arena o en las siguientes, mientras el power-up siga vivo *(definir una duración máxima, o un numero de balas máximo, ... en función del power-up).
+
  
  
  
