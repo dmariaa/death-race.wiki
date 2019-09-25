@@ -1,6 +1,10 @@
 ### Mecánicas
 
-This is the where you start getting more specific on how some of the systems in the game will work. This includes how characters move in the game, what gameplay actions are available, item inventory and attributes, and how the game progresses from level to level.
+El juego se jugará en partidas de 2 a 4 jugadores, todos contra todos. El servidor permitirá a cualquier usuario crear una nueva partida. 
+
+Cada jugador conduce un *vehículo (por definir si son coches, motos, ...)* por la **arena** del videojuego. El vehículo se mueve en linea recta, los giros son de 90 grados siempre, es decir el vehículo se mueve en dirección norte o sur o este u oeste. El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
+
+
 
 #### Características de personajes
 | Personaje | Movimiento / Habilidades / Acciones |
