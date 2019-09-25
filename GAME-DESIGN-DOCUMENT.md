@@ -65,9 +65,11 @@ This is the where you start getting more specific on how some of the systems in 
 #### Sistema de puntuación
 | Elemento de puntuación | Descripción |
 | :--------------------- | :---------- |
-| List the scoring attribute | Describe how the player obtains this and the benefits. For instance, does getting more points unlock a special level. |
+| Estela | El usuario va sumando puntos según su estela se va haciendo más larga |
+| Muerte| El usuario va  |
 
-El elemento de puntuación será la estela que deja cada jugador. Trazar una estela mayor dará más puntos al usuario. La desventaja que tiene es que aquellos con una menor estela, tendrán mejores powerups que aquellos con una mayor con el fin de equilibrar el juego.
+El elemento de puntuación será la estela que deja cada jugador. Trazar una estela mayor dará más puntos al usuario. El usuario ganará diez puntos por cada metro cubierto de estela. La desventaja que tiene es que aquellos con una menor estela, tendrán mejores powerups que aquellos con una mayor con el fin de equilibrar el juego.
+Otro sistema de puntuación que hay es
 
 ### Diseño de los niveles
 
