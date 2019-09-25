@@ -1,8 +1,41 @@
 ### Mecánicas
 
-El juego se jugará en partidas de 2 a 4 jugadores, todos contra todos. El servidor permitirá a cualquier usuario crear una nueva partida. 
+Modo de juego:
 
-Cada jugador conduce un *vehículo (por definir si son coches, motos, ...)* por la **arena** del videojuego. El vehículo se mueve en linea recta, los giros son de 90 grados siempre, es decir el vehículo se mueve en dirección norte o sur o este u oeste. El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
+* El juego se jugará en partidas de 2 a 4 jugadores, todos contra todos. 
+
+Partidas:
+
+* El servidor permitirá a cualquier usuario crear una nueva partida.
+* En cada partida se jugará un número *infinito* de arenas, mientras el número de jugadores mínimo siga activo en la partida.
+* Las partidas disponibles, las que se están jugando y las terminadas se listarán en el videojuego.
+* Un usuario podrá solicitar unirse a una partida que no haya comenzado aún, y/o que no se encuentre completa. Cuando un jugador entre en una partida activa que no está completa deberá esperar a que termine la *arena* actual para jugar.
+* Cuando se complete el número mínimo (a elegir por el creador de la partida entre 2 y 4 jugadores) de jugadores activos en una partida, esta dará comienzo automáticamente.
+
+Mecánicas de juego:
+
+* Cada jugador conduce un *vehículo (por definir si son coches, motos, ...)* por la **arena** del videojuego. 
+* El vehículo se mueve en linea recta, los giros son de 90 grados siempre, es decir el vehículo se mueve en dirección norte o sur o este u oeste. 
+* El jugador controla la dirección del vehículo, su velocidad (máxima y mínima, no se puede detener) y la activación/desactivación de power-ups.
+* El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
+* El vehículo que choca contra una estela, explota, y su jugador muere en esta arena.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+
+
+
+
+
+
+
 
 
 
