@@ -66,10 +66,11 @@ This is the where you start getting more specific on how some of the systems in 
 | Elemento de puntuación | Descripción |
 | :--------------------- | :---------- |
 | Estela | El usuario va sumando puntos según su estela se va haciendo más larga |
-| Muerte| El usuario va  |
+| Muerte | Se tiene en cuenta el número de bajas y de muertes del usuario y su división determinará el ganador de la partida  |
 
 El elemento de puntuación será la estela que deja cada jugador. Trazar una estela mayor dará más puntos al usuario. El usuario ganará diez puntos por cada metro cubierto de estela. La desventaja que tiene es que aquellos con una menor estela, tendrán mejores powerups que aquellos con una mayor con el fin de equilibrar el juego.
-Otro sistema de puntuación que hay es
+
+Otro sistema de puntuación y el que decidirá el ganador de la partida es el ratio de bajas/muertes. A lo largo de las diferentes arenas se contabilizará las muertes causadas por un jugador, ya sea por su estela o por el efecto de un powerup, y se dividirá entre las muertes que sufra, ya sea contra otra estela, powerup, los límites del juego, obstáculos o trampas del mapa. El que posea un ratio más alto al final de la partida será el ganador.
 
 ### Diseño de los niveles
 
