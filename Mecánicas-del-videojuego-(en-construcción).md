@@ -57,5 +57,3 @@ Mecánicas de juego:
 | Elemento de puntuación | Descripción |
 | :--------------------- | :---------- |
 | List the scoring attribute | Describe how the player obtains this and the benefits. For instance, does getting more points unlock a special level. |
-
-El elemento de puntuación será la estela que deja cada jugador. Trazar una estela mayor dará más puntos al usuario. La desventaja que tiene es que aquellos con una menor estela, tendrán mejores powerups que aquellos con una mayor con el fin de equilibrar el juego.
