@@ -32,9 +32,9 @@ El jugador se encargará de controlar a Nitro, un piloto nuevo que decide partic
 
 La historia a nivel jugable no tiene presencia. Simplemente da un pretexto al jugador para que comience a jugar. Se ha intentado que la historia se adapte al gameplay pensado, ya sea con la mecánica principal que es no perder al chocarte con las estelas de otros jugadores como con la situación de las partidas que es constante hasta que todos los jugadores se marchen.
 
-| Personaje | Descripción | Características | Notas |
-| :-------- | :---------- | :-------------- | :---- |
-| Nitro | Describe the character. It is a playable character or NPC. How does this character fit into the story, etc. | Describe the character’s abilities, personality and so forth. | Present any other notes about the character. |
+| Personaje | Descripción | Características |
+| :-------- | :---------- | :-------------- |
+| Nitro |Es el personaje principal de la historia y el que controlará el jugador. Es bastante delgado, con pelo castaño y corto, algo despeinado. No es muy alto, ya que solo tiene 16 años. Tiene una mirada seria pero suele sonreír. Su traje de piloto es rojo con el pecho naranja y hombreras verdes.| Se crió en los barrios bajos cuando Death Race llevaba ya varios años en funcionamiento. Es impetuoso y no suele confiar en nadie de a su alrededor. Desde pequeño se ha metido en muchas peleas y cree que su manera de vivir es como se debería vivir, todo lo demás es una pérdida de tiempo.|
 
 ## Jugabilidad / Gameplay
 
