@@ -20,7 +20,7 @@ Este juego es de corte clásico, por lo que uno de sus sectores principales de j
 
 ## Historia y personajes
 
-En el planeta de Vumex, existía un problema de superpoblación en los barrios bajos. La gente vivía en la pobreza y dentro de los suburbios hay muchos robos y delincuencia. Para acabar con este problema y poder hacer ingreso con los necesitados, la élite de Vumex ideó un deporte extremo en el que se matarían entre ellos. Este juego se nombró Death Race.
+En el planeta de Vumex, existía un problema de superpoblación en los barrios bajos. La gente vivía en la pobreza y dentro de los suburbios había muchos robos y delincuencia. Para acabar con este problema y poder hacer ingreso con los necesitados, la élite de Vumex ideó un deporte extremo en el que se matarían entre ellos. Este juego se nombró Death Race.
 
 El juego consistía en elegir entre 2 y 4 pilotos, en función del precio de la entrada (a más pilotos, más cara); y que compitan en un circuito cerrado dejando estelas de luz por donde han circulado. Los pilotos visten un traje especial que les vuelve fotosensibles, por lo que al pasar por una de las estelas de luz, el piloto muere.
 
