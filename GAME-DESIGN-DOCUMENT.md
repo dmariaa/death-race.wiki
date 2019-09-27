@@ -20,11 +20,21 @@ Este juego es de corte clásico, por lo que uno de sus sectores principales de j
 
 ## Historia y personajes
 
-This is where you present a story synopsis, and discuss how the story will unfold as the player makes his or her way through the game. Include information on the key characters in the game, including descriptions, abilities, characteristics, how they fit into the story, how they affect gamplay, what the player will learn from them, etc. 
+En el planeta de Vumex, existía un problema de superpoblación en los barrios bajos. La gente vivía en la pobreza y dentro de los suburbios hay muchos robos y delincuencia. Para acabar con este problema y poder hacer ingreso con los necesitados, la élite de Vumex ideó un deporte extremo en el que se matarían entre ellos. Este juego se nombró Death Race.
+
+El juego consistía en elegir entre 2 y 4 pilotos, en función del precio de la entrada (a más pilotos, más cara); y que compitan en un circuito cerrado dejando estelas de luz por donde han circulado. Los pilotos visten un traje especial que les vuelve fotosensibles, por lo que al pasar por una de las estelas de luz, el piloto muere.
+
+Cuando sólo queda un piloto, éste es declarado como el ganador de la ronda. Lo que esto supone es que sigue pilotando en las siguientes rondas hasta que fallece. Desde que se empezó la primera ronda, Death Race no se ha cerrado, está en un continuo entrar y salir de pilotos.
+
+El juego se volvió tan popular que comenzaron a venir desde otros planetas para ver esta competición a muerte. La superpoblación consiguió controlarse y ahora se recompensa a la familia de cada piloto que participa con dinero en función de cuántas rondas dure.
+
+El jugador se encargará de controlar a Nitro, un piloto nuevo que decide participar para añadir emoción a su vida. La misión del jugador será que Nitro se convierta en el mejor piloto de la arena ronda tras ronda.
+
+La historia a nivel jugable no tiene presencia. Simplemente da un pretexto al jugador para que comience a jugar. Se ha intentado que la historia se adapte al gameplay pensado, ya sea con la mecánica principal que es no perder al chocarte con las estelas de otros jugadores como con la situación de las partidas que es constante hasta que todos los jugadores se marchen.
 
 | Personaje | Descripción | Características | Notas |
 | :-------- | :---------- | :-------------- | :---- |
-| Character name | Describe the character. It is a playable character or NPC. How does this character fit into the story, etc. | Describe the character’s abilities, personality and so forth. | Present any other notes about the character. |
+| Nitro | Describe the character. It is a playable character or NPC. How does this character fit into the story, etc. | Describe the character’s abilities, personality and so forth. | Present any other notes about the character. |
 
 ## Jugabilidad / Gameplay
 
