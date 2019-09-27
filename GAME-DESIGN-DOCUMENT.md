@@ -16,7 +16,7 @@ En principio, para la única plataforma para la que estaría sería ordenador.
 
 ## Audiencia objetivo
 
-Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90. A su vez, su componente puramente online, le hace un juego bastante apto para la gran franja de jugadores, las personas entre 16 y 24 años. Por último, podemos decir que los jóvenes jugadores, o aquellas personas que juegan de forma casual a los videojuegos, no serían el público objetivo del mismo. El primero es descartado por el componente violento del título y el segundo debido a que no están acostumbrados a este título podrían sentir rechazo.
+Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. Por último, podemos decir que los jóvenes jugadores, o aquellas personas que juegan de forma casual a los videojuegos, no serían el público objetivo del mismo. El primero es descartado por el componente violento del título y el segundo debido a que no están acostumbrados a este título podrían sentir rechazo.
 
 ## Historia y personajes
 
