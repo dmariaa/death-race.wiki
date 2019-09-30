@@ -73,14 +73,17 @@ This is the where you start getting more specific on how some of the systems in 
 | Game Mode / Difficulty Name | Describe the objectives, hazards in the game mode. And discuss how the player progresses from level to level |
 
 #### Sistema de puntuación
-| Elemento de puntuación | Descripción |
-| :--------------------- | :---------- |
-| Estela | El usuario va sumando puntos según su estela se va haciendo más larga |
-| Muerte | Se tiene en cuenta el número de bajas y de muertes del usuario y su división determinará el ganador de la partida  ********** |
+| Elemento de puntuación | Descripción | Puntos dados |
+| :--------------------- | :---------- | :------------|
+| Estela | El usuario va sumando puntos según su estela se va haciendo más larga | 10 puntos por cada metro recorrido |
+| Muerte | Se tiene en cuenta el número de bajas del usuario y será uno de los factores a tener en cuenta para ganar la partida. | 250 puntos por cada baja |
+| Ganador de la arena | El último que sobreviva a cada ronda se le declarará ganador de la arena | 500 puntos a cada ganador de la arena |
 
-El elemento de puntuación será la estela que deja cada jugador. Trazar una estela mayor dará más puntos al usuario. El usuario ganará diez puntos por cada metro cubierto de estela. La desventaja que tiene es que aquellos con una menor estela, tendrán mejores powerups que aquellos con una mayor con el fin de equilibrar el juego.
+La puntuación estará formada por tres elementos: la estela, las bajas y el ganador de cada ronda. Trazar una estela mayor dará más puntos al usuario. El usuario ganará diez puntos por cada metro cubierto de estela. A lo largo de las diferentes arenas se contabilizará las muertes causadas por un jugador, ya sea por su estela o por el efecto de un powerup. Finalmente el jugador que sobreviva a cada ronda será declarado como el "ganador de la arena" y se llevará una recompensa por su victoria.
 
-Otro sistema de puntuación y el que decidirá el ganador de la partida es el ratio de bajas/muertes. A lo largo de las diferentes arenas se contabilizará las muertes causadas por un jugador, ya sea por su estela o por el efecto de un powerup, y se dividirá entre las muertes que sufra, ya sea contra otra estela, powerup, los límites del juego, obstáculos o trampas del mapa. El que posea un ratio más alto al final de la partida será el ganador.
+De la manera establecida, por cada metro cubierto de estela, el jugador obtendrá 10 puntos; por cada asesinato obtendrá 250 puntos y por ser ganador de la arena se obtendrá 500 puntos. La suma de todos estos valores al final de todas las rondas hará lo llamado como puntuación y quien tenga una mayor puntuación será el ganador de la partida.
+
+Nota: todos estos valores son relativos y se cambiarán (si fuera necesario) en función de la longitud de los escenarios, la dificultad (o facilidad) para derrotar y diferentes valores para dar una jugabilidad más justa y equilibrada.
 
 ### Diseño de los niveles
 
