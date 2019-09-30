@@ -83,7 +83,7 @@ La puntuación estará formada por tres elementos: la estela, las bajas y el gan
 
 De la manera establecida, por cada metro cubierto de estela, el jugador obtendrá 10 puntos; por cada asesinato obtendrá 250 puntos y por ser ganador de la arena se obtendrá 500 puntos. La suma de todos estos valores al final de todas las rondas hará lo llamado como puntuación y quien tenga una mayor puntuación será el ganador de la partida.
 
-Nota: todos estos valores son relativos y se cambiarán (si fuera necesario) en función de la longitud de los escenarios, la dificultad (o facilidad) para derrotar y diferentes valores para dar una jugabilidad más justa y equilibrada.
+*Nota*: todos estos valores son relativos y se cambiarán (si fuera necesario) en función de la longitud de los escenarios, la dificultad (o facilidad) para derrotar y diferentes valores para dar una jugabilidad más justa y equilibrada.
 
 ### Diseño de los niveles
 
