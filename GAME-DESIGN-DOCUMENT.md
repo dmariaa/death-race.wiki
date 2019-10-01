@@ -8,7 +8,10 @@ En Death Race hasta 4 jugadores se enfrentaran entre ellos con el fin de ganar l
 
 ## Género
 
-El videojuego se podría clasificar dentro del género arcade debido a la nula historia que presenta, el ranking de jugadores junto con la puntuación más alta y a que su carácter apuesta por la diversión pura.
+El videojuego se podría clasificar dentro de los siguientes géneros:
+* **Arcade** es el principal género en que encaja el videojuego. Aspectos como su acción rápida, el ranking de jugadores junto con la puntuación más alta lo encajan principalmente dentro de esta categoría.
+* Por sus características de lucha a "muerte" entre los distintos jugadores presenta rasgos de **Beat'em up**.
+* Los powerups y trampas también dotan a este videojuego de un cierto carácter **Estratégico**, aunque es posible jugar el videojuego sin necesidad de estrategia alguna.
 
 ## Plataformas
 
@@ -16,39 +19,51 @@ En principio, para la única plataforma para la que estaría sería ordenador.
 
 ## Audiencia objetivo
 
-Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. Por último, podemos decir que los jóvenes jugadores, o aquellas personas que juegan de forma casual a los videojuegos, no serían el público objetivo del mismo. El primero es descartado por el componente violento del título y el segundo debido a que no están acostumbrados a este título podrían sentir rechazo.
+Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90 y las máquinas arcade. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. 
+
+Por último, podemos decir que los jóvenes jugadores, o aquellas personas que juegan de forma casual a los videojuegos, no serían el público objetivo del mismo. El primero es descartado por el componente violento del título y el segundo debido a que no están acostumbrados a este título podrían sentir rechazo.
 
 ## Historia y personajes
 
 En el planeta de Vumex, existía un problema de superpoblación en los barrios bajos. La gente vivía en la pobreza y dentro de los suburbios había muchos robos y delincuencia. Para acabar con este problema y poder hacer ingreso con los necesitados, la élite de Vumex ideó un deporte extremo en el que se matarían entre ellos. Este juego se nombró Death Race.
 
-El juego consistía en elegir entre 2 y 4 pilotos, en función del precio de la entrada (a más pilotos, más cara); y que compitan en un circuito cerrado dejando estelas de luz por donde han circulado. Los participantes visten un traje especial que les vuelve fotosensibles, por lo que al pasar por una de las estelas de luz, el piloto muere.
+El juego consistía en elegir entre 2 y 4 pilotos, en función del precio de la entrada (a más pilotos, más cara); y que compitan en un circuito cerrado dejando estelas de luz por donde han circulado. Los participantes visten un traje especial que les vuelve fotosensibles, por lo que al pasar por una de las estelas de luz, el piloto muere en el juego.
 
 Cuando sólo queda un piloto, éste es declarado como el ganador de la ronda. Lo que esto supone es que sigue estando en las siguientes rondas hasta que fallece. Desde que se empezó la primera ronda, Death Race no se ha cerrado, está en un continuo entrar y salir de conductores.
 
 El juego se volvió tan popular que comenzaron a venir desde otros planetas para ver esta competición a muerte. La superpoblación consiguió controlarse y ahora se recompensa a la familia de cada piloto que participa con dinero en función de cuántas rondas dure.
 
-El jugador se encargará de controlar a Nitro, un piloto nuevo que decide participar para añadir emoción a su vida. La misión del jugador será que Nitro se convierta en el mejor piloto de la arena ronda tras ronda.
+El jugador representa uno de estos pilotos que han encontrado en el juego su medio de vida. 
 
-La historia a nivel jugable no tiene presencia. Simplemente da un pretexto al jugador para que comience a jugar. Se ha intentado que la historia se adapte al gameplay pensado, ya sea con la mecánica principal que es no perder al chocarte con las estelas de otros jugadores como con la situación de las partidas que es constante hasta que todos los jugadores se marchen.
-
-| Personaje | Descripción | Características |
-| :-------- | :---------- | :-------------- |
-| Nitro |Es el personaje principal de la historia y el que controlará el jugador. Es bastante delgado, con pelo castaño y corto, algo despeinado. No es muy alto, ya que solo tiene 16 años. Tiene una mirada seria pero suele sonreír. Su traje de piloto es rojo con el pecho naranja y hombreras verdes.| Se crió en los barrios bajos cuando Death Race llevaba ya varios años en funcionamiento. Es impetuoso y no suele confiar en nadie de a su alrededor. Desde pequeño se ha metido en muchas peleas y cree que su manera de vivir es como se debería vivir, todo lo demás es una pérdida de tiempo.|
-
-## Jugabilidad / Gameplay
+## Jugabilidad, Gameplay
 
 ### Resumen de jugabilidad
 
-Include information on the game genre and how it is different, similar, or a hybrid of existing genres. Discuss what platform the game will be on, if it is going to be on multiple platforms discuss ways the game will be modified for each platform. Also, provide a general overview of the game modes available in single player and multiplayer. Also, list the Key Gameplay Features (selling features) of the game.
+El jugador controlará un **vehículo** que se desplaza por la arena en linea recta. Puede realizar giros de 90º a derecha e izquierda. A lo largo de su recorrido se va desplegando una estela/un muro. El corredor debe evitar chocar contra otro corredor, los muros naturales del escenario o los desplegados por los propios vehículos ya que esto supondrá un accidente que terminará su participación en la arena.
 
-### Experiencia de usuario
+En la arena encontrará trampas y ayudas por los que debe luchar con el resto de jugadores.
 
-Provide a general overview of how the player experiences the game. Walk them through the screens they will see, what the level looks like and what their character can do. Give them a brief idea of objectives & hazards they will face.  This should be in a second-person point of view using the word “you” to tell a story to the audience (players).
+En el juego participan un mínimo de 2 jugadores y un máximo de 4 *(revisar)*
+
+### Experiencia de usuario
+
+El juego presentaría al usuario:
+
+* Un "hall" del juego desde el cual podrá ver las partidas disponibles o crear una partida nueva. También podrá acceder a las estadísticas del videojuego y a las opciones de configuración. También podrá personalizar sus características *(en este momento su alias nada más)*
+
+* Al crear una nueva partida o unirse a una, el jugador accederá al "hall" de la partida. En está pantalla realizará la espera mientras se unen el resto de jugadores, podrá ver los jugadores que ya se han unido, elegir su "color" para esta partida. *(Ver la posibilidad de incluir un chat)*
+
+* Cuando se hayan conectado todos los jugadores, el juego dará paso a la "arena" de juego. En primer lugar mostrará la arena con la posición de partida de todos los jugadores, la situación de las trampas y power-ups. Una cuenta atrás dará la salida. En el momento del arranque, cuando el contador llegue a cero, las trampas y power-ups se ocultarán, aunque permanecerán activos en la arena. Los **vehículos** se pondrán en marcha. El jugador podrá controlar la dirección de la moto (giros de 90º, siempre en linea recta) y la velocidad (con una velocidad mínima y una máxima, no se debe perder la sensación de "velocidad"). Cada cierto tiempo, las trampas y power-ups se volverán visibles por unos segundos para recordar a los usuarios donde están, aunque permanecerán activos estén visibles u ocultos. Al colisionar con un muro, ya sean los naturales de la arena o los generados por los **vehículos** (incluido el propio) o con una trampa, el **vehículo** se estrellará y finalizará su participación en la arena, el jugador quedará como un observador pasivo de la acción.
+
+* Cuando todos los jugadores hayan muerto, volverán al hall de la partida donde verán las puntuaciones obtenidas y, si no deciden salirse, entrarán en la siguiente arena, repitiendo la mecánica del punto anterior. Si el jugador decide salir de la partida, volverá al hall del videojuego dónde podrá unirse a otra partida.
 
 ### Directrices de jugabilidad
 
-This is a set of guidelines that the game must adhere to throughout the development process. These include rules for what is allowed and not allowed in the game. For instance, if you are creating a game for children, you will want to define guidelines for the level of violence presented in the game, what language can be used, and so on. 
+* El juego debe transmitir sensación de velocidad, de ahí limitar la velocidad mínima.
+* Al ser partidas rápidas, el jugador que pierde no se aburrirá viendo cómo juegan los demás.
+* El tiempo de espera en los halls de las partidas debería minimizarse, también las transiciones entre las arenas.
+* Los power-ups deben representar una ventaja, pero tener limitado su tiempo de uso para no ser completamente determinantes.
+* Debe haber un límite en el número de power-ups que el usuario puede llevar.
 
 ### Objetivos y recompensas
 
@@ -77,7 +92,34 @@ Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localiza
 
 ### Mecánicas
 
-This is the where you start getting more specific on how some of the systems in the game will work. This includes how characters move in the game, what gameplay actions are available, item inventory and attributes, and how the game progresses from level to level.
+#### Resumen de las mecánicas
+
+Modo de juego:
+
+* El juego se jugará en partidas de 2 a 4 jugadores, todos contra todos. 
+
+Partidas:
+
+* El servidor permitirá a cualquier usuario crear una nueva partida.
+* En cada partida se jugará un número *infinito* de arenas, mientras el número de jugadores mínimo siga activo en la partida.
+* Las partidas disponibles, las que se están jugando y las terminadas se listarán en el videojuego.
+* Un usuario podrá solicitar unirse a una partida que no haya comenzado aún, y/o que no se encuentre completa. Cuando un jugador entre en una partida activa que no está completa deberá esperar a que termine la *arena* actual para jugar.
+* Cuando se complete el número mínimo (a elegir por el creador de la partida entre 2 y 4 jugadores) de jugadores activos en una partida, esta dará comienzo automáticamente.
+
+Mecánicas de juego:
+
+* Cada jugador conduce un *vehículo (por definir si son coches, motos, ...)* por la **arena** del videojuego. 
+* El vehículo se mueve en linea recta, los giros son de 90 grados siempre, es decir el vehículo se mueve en dirección norte o sur o este u oeste. 
+* El jugador controla la dirección del vehículo, su velocidad (máxima y mínima, no se puede detener) y la activación/desactivación de power-ups.
+* El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
+* Además de las estelas, en la **arena** puede haber **muros** naturales (incluidos los límites de la arena).
+* El vehículo que choca contra una estela o un muro, explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
+* La longitud de la estela determina la puntuación del jugador, el último que queda *vivo* se suma los puntos de todos los jugadores oponentes.
+* En la arena hay trampas y power-ups ocultos. Cada *cierto tiempo (por definir)* se muestran durante *unos segundos (por definir)* las trampas y los power-ups tras los cuales estos se vuelven a ocultar. El vehículo puede recoger un power-up o caer en una trampa esté visible o no.
+* El vehículo que recoge un power-up puede usarlo en esta arena o en las siguientes, mientras el power-up *siga vivo (definir una duración máxima, o un numero de balas máximo, ... en función del power-up)*.
+* El vehículo que cae en una trampa explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
+* La puntuación se va acumulando a lo largo de las distintas **arenas** jugadas en una **partida**.
+
 
 #### Características de personajes
 | Personaje | Movimiento / Habilidades / Acciones |
