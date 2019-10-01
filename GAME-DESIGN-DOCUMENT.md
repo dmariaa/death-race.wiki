@@ -52,11 +52,11 @@ This is a set of guidelines that the game must adhere to throughout the developm
 
 ### Objetivos y recompensas
 
-This is where you present more details on how the gameplay will motivate the player to progress through the game. Discuss rewards and penalties and the difficulty level. You can use the table below to help break down objectives and rewards.
+El videojuego, al pertenecer al género arcade, motivará al jugador dándole una puntuación (que se calculará en base a determinados elementos como explicamos en el apartado "Puntuación"). Esto incitará a que el mismo usuario se quiera superar a sí mismo jugando una y otra vez. A su vez, a ser un juego online, el factor competitivo será otro de los factores que anima a los jugadores a, no sólo jugar para mejorar contra sí mismos, sino para vencer a sus rivales.
 
 | Objetivos | Recompensas | Niveles de dificultad |
 | :-------- | :---------- | :-------------------- |
-| List ways of how the player is rewarded and when. | Discuss things that hinder the player on progressing | Discuss the difficulty levels within the game |
+| Vencer durante las diferentes rondas y quedar como ganador de la partida | La recompensa de seguir jugando a lo largo de la partida y no abandonar será obtener una puntuación mayor, ya que a más rondas, más puntos; para poder ser reconocido como ganador de la partida. | El nivel de dificultad dependerá de la habilidad del propio jugador y de la habilidad de los usuarios contra los que se enfrente. Se intentará poner un terreno neutro en el que el equilibrio de la partida sea roto por los propios jugadores. |
 
 ### Power-ups
 Death Race contará con varios Power-ups que harán más disfrutable y entretenidas las partidas. Estos Power-ups estarán distribuidos por el mapa de manera que cualquiera de los usuarios podrá cogerlos. Los Power-ups se podrán recoger y utilizar cuando el jugador crea oportuno, no siendo obligatorio ni automático su uso tras tocarlos.
