@@ -15,7 +15,7 @@ git clone git@github.com:dmariaa/death-race.git
 
 ```
 cd death-race
-npm install
+npm install http-server
 ```
 
 Una vez instalado, para servir la aplicación cliente desde el directorio del proyecto:
