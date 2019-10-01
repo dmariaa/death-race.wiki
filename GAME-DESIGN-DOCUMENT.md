@@ -72,7 +72,7 @@ Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localiza
 | Sharp Knife | Cuchillo afilado. Un arma bastante común en los barrios bajos de Vumex | Se lanza un cuchillo en línea recta que mata a un enemigo si lo impacta |
 | Poison of Wisdom | Pócima venenosa de color verde que se da a presos cuando se quiere que confiesen | Desvela todas las trampas del mapa a cambio de quitar 500 puntos |
 | Laser shot | Arma blanca y azul usada por los mejores guerreros de Vumex. Dispara un láser rojo que disuelve al enemigo al instante | Tiene 3 disparos que avanzan en línea recta. Una vez usados los tres, el usuario muere |
-| Missile Commanded | Gran misil tele-dirigido que persigue al enemigo hasta alcanzarlo | Misil que sólo se puede usar si se va último en la partida y se han completado más de 3 rondas. Persigue a un enemigo hasta matarlo. |
+| Commanded Missile | Gran misil tele-dirigido que persigue al enemigo hasta alcanzarlo | Misil que sólo se puede usar si se va último en la partida y se han completado más de 3 rondas. Persigue a un enemigo hasta matarlo. |
 
 
 ### Mecánicas
