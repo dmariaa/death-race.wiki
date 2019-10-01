@@ -68,7 +68,7 @@ Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localiza
 | Spark Drink | Bebida energética de color amarillo de uno de los patrocinadores: Sparky S.A. | Aumenta en x1,5 la velocidad del usuario durante 3 segundos |
 | Gummy Bomb | Pequeña bomba que no se puede lanzar por su componente pegajoso | Afecta a los usuarios que estén a una casilla de distancia de quien la activa |
 | Mirror Shield | Armadura naranja con varios espejos que reflejan cualquier efecto enemigo | Devuelve el efecto de otro Power-up al usuario que lo lanzó |
-| String's Puppet | Cuerdas de una marioneta vieja, pero que se conservan en perfecto estado | Cambias de dirección a un enemigo 90º a la izquierda |
+| Strings' Puppet | Cuerdas de una marioneta vieja, pero que se conservan en perfecto estado | Cambias de dirección a un enemigo 90º a la izquierda |
 | Sharp Knife | Cuchillo afilado. Un arma bastante común en los barrios bajos de Vumex | Se lanza un cuchillo en línea recta que mata a un enemigo si lo impacta |
 | Poison of Wisdom | Pócima venenosa de color verde que se da a presos cuando se quiere que confiesen | Desvela todas las trampas del mapa a cambio de quitar 500 puntos |
 | Laser shot | Arma blanca y azul usada por los mejores guerreros de Vumex. Dispara un láser rojo que disuelve al enemigo al instante | Tiene 3 disparos que avanzan en línea recta. Una vez usados los tres, el usuario muere |
