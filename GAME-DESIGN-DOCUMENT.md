@@ -83,11 +83,15 @@ Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localiza
 | Spark Drink | Bebida energética de color amarillo de uno de los patrocinadores: Sparky S.A. | Aumenta en x1,5 la velocidad del usuario durante 3 segundos |
 | Gummy Bomb | Pequeña bomba que no se puede lanzar por su componente pegajoso | Afecta a los usuarios que estén a una casilla de distancia de quien la activa |
 | Mirror Shield | Armadura naranja con varios espejos que reflejan cualquier efecto enemigo | Devuelve el efecto de otro Power-up al usuario que lo lanzó |
-| Strings' Puppet | Cuerdas de una marioneta vieja, pero que se conservan en perfecto estado | Cambias de dirección a un enemigo 90º a la izquierda |
+| Strings' Puppet | Cuerdas de una marioneta vieja, pero que se conservan en perfecto estado | Cambias de dirección a un enemigo 90º a la izquierda o a la derecha, en función de lo que quiera el usuario.|
 | Sharp Knife | Cuchillo afilado. Un arma bastante común en los barrios bajos de Vumex | Se lanza un cuchillo en línea recta que mata a un enemigo si lo impacta |
 | Poison of Wisdom | Pócima venenosa de color verde que se da a presos cuando se quiere que confiesen | Desvela todas las trampas del mapa a cambio de quitar 500 puntos |
 | Laser shot | Arma blanca y azul usada por los mejores guerreros de Vumex. Dispara un láser rojo que disuelve al enemigo al instante | Tiene 3 disparos que avanzan en línea recta. Una vez usados los tres, el usuario muere |
-| Commanded Missile | Gran misil tele-dirigido que persigue al enemigo hasta alcanzarlo | Misil que sólo se puede usar si se va último en la partida y se han completado más de 3 rondas. Persigue a un enemigo hasta matarlo. |
+| Commanded Missile | Gran misil tele-dirigido que persigue se lanza sobre un punto | Misil que sólo se puede usar si se va último en la partida y se han completado más de 3 rondas. Se eligen un punto en el mapa y explota todo lo que haya en ese y los 8 puntos que le rodean, ya sean trampas, estelas, muros o enemigos. |
+| Ghost Coat | Capa encantada que usaban los ladrones de guante blanco para atracar bancos o joyerías | Al ponerte la capa, puedes atravesar muros y estelas durante los 5 segundos que duran. Tampoco se activan las trampas por las que pases |
+| Drill Horn | Cuerno metálico que se puede colocar en el casco de la equipación | Permite atravesar, rompiendo, hasta tres bloques de muro. |
+| Friendship present | Caja de regalo que se da a alguien cuando se quiere reforzar la amistad | Se elije un punto aleatorio del mapa y sale un Power-Up (distinto a este) aleatorio también. |
+| Time Wizard | Pequeño reloj rojo que puede controlar el tiempo | Reduces a x0.5 la velocidad de uno de los jugadores. Este se elige de forma aleatoria. |
 
 
 ### Mecánicas
