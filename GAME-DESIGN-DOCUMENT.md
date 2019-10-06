@@ -150,19 +150,31 @@ De la manera establecida, por cada metro cubierto de estela, el jugador obtendr�
 
 ### Diseño de los niveles
 
-Discuss the levels. How many levels will the game have, what will be included in each level. Include overall look and feel, hazards the level presents, difficulty, objectives, etc. 
-
+Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma aleatoria. Para que el jugador no sepa en ningún momento dónde se encuentran los Powerups o las trampas, se optará por que estas aparezcan de forma aleatoria por el mapa. 
 | Nivel | Descripción |
 | :---- | :---------- |
 | Level name and/or pic of it | List or describe the level’s look, difficulty, hazards, and objectives. |
 
 ### Esquema de control
 
-Describe the control setup for the game. Does your game use touch input, a controller, or mouse & keyboard? Discuss the functionality of each button/touch. It may help to insert a diagram/pic to help explain the actions.
+Para Death Race, hemos elegido una distribución de teclado clásica, usamos las teclas WASD para controlar la moto y QER para los Powerups. Por otro lado, al tratarse de un juego que nos permite jugar en local, también definimos cuales son las teclas del mismo, usando las flechas de dirección del teclado para controlar la moto y las teclas 123 del teclado numérico para los Powerups.
 
 | Botón | Acción |
 | :---- | :----- |
-| List the button | Describe what functionality the button press has within the game. |
+| W | Al pulsar esta Tecla, la moto acelerará hasta que soltemos el botón o llegue al límite de velocidad.|
+|    |
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
 
 ### Estética e interfaz de usuario
 
