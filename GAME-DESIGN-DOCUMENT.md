@@ -154,7 +154,11 @@ Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma a
 
 | Nivel | Descripción |
 | :---- | :---------- |
-| Level name and/or pic of it | List or describe the level’s look, difficulty, hazards, and objectives. |
+| Nivel 1 |  |
+| Nivel 2 |  |
+| Nivel 3 |  |
+| Nivel 4 |  |
+| Nivel 5 |  |
 
 ### Esquema de control
 
