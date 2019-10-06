@@ -151,6 +151,7 @@ De la manera establecida, por cada metro cubierto de estela, el jugador obtendr�
 ### Diseño de los niveles
 
 Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma aleatoria. Para que el jugador no sepa en ningún momento dónde se encuentran los Powerups o las trampas, se optará por que estas aparezcan de forma aleatoria por el mapa. 
+
 | Nivel | Descripción |
 | :---- | :---------- |
 | Level name and/or pic of it | List or describe the level’s look, difficulty, hazards, and objectives. |
