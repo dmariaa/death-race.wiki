@@ -162,19 +162,19 @@ Para Death Race, hemos elegido una distribución de teclado clásica, usamos las
 | Botón | Acción |
 | :---- | :----- |
 | W | Al pulsar esta Tecla, la moto acelerará hasta que soltemos el botón o llegue al límite de velocidad.|
-|    |
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
+| S | Al pulsar esta Tecla, la moto desacelerará hasta que soltemos el botón o llegue a la velocidad mínima.|
+| D | Al pulsar esta Tecla, la moto girará 90º hacia la derecha.|
+| A | Al pulsar esta Tecla, la moto girará 90º hacia la izquierda.|
+| Q | Al pulsar esta Tecla, se cambiará la selección del Powerup hacia la izquierda.|
+| E | Al pulsar esta Tecla, se cambiará la selección del Powerup hacia la derecha.|
+| R | Al pulsar esta Tecla, se usará el Powerup seleccionado.|
+| ↑ | Al pulsar esta Tecla, la moto del segundo jugador acelerará hasta que soltemos el botón o llegue al límite de velocidad.|
+| ↓ | Al pulsar esta Tecla, la moto del jugador desacelerará hasta que soltemos el botón o llegue a la velocidad mínima.|
+| ← | Al pulsar esta Tecla, la moto del segundo jugador girará 90º hacia la izquierda.|
+| → | Al pulsar esta Tecla, la moto del segundo jugador girará 90º hacia la derecha.|
+| 1 | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la izquierda.|
+| 2 | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la derecha.|
+| 3 | Al pulsar esta Tecla, se usará el Powerup seleccionado por el segundo jugador.|
 
 ### Estética e interfaz de usuario
 
