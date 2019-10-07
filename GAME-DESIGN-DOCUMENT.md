@@ -45,6 +45,14 @@ En la arena encontrará trampas y ayudas por los que debe luchar con el resto de
 
 En el juego participan un mínimo de 2 jugadores y un máximo de 4 *(revisar)*
 
+### Directrices de jugabilidad
+
+* El juego debe transmitir sensación de velocidad, de ahí limitar la velocidad mínima.
+* Al ser partidas rápidas, el jugador que pierde no se aburrirá viendo cómo juegan los demás.
+* El tiempo de espera en los halls de las partidas debería minimizarse, también las transiciones entre las arenas.
+* Los power-ups deben representar una ventaja, pero tener limitado su tiempo de uso para no ser completamente determinantes.
+* Debe haber un límite en el número de power-ups que el usuario puede llevar.
+
 ### Experiencia de usuario
 
 El juego presentaría al usuario:
@@ -56,43 +64,6 @@ El juego presentaría al usuario:
 * Cuando se hayan conectado todos los jugadores, el juego dará paso a la "arena" de juego. En primer lugar mostrará la arena con la posición de partida de todos los jugadores, la situación de las trampas y power-ups. Una cuenta atrás dará la salida. En el momento del arranque, cuando el contador llegue a cero, las trampas y power-ups se ocultarán, aunque permanecerán activos en la arena. Los **vehículos** se pondrán en marcha. El jugador podrá controlar la dirección de la moto (giros de 90º, siempre en linea recta) y la velocidad (con una velocidad mínima y una máxima, no se debe perder la sensación de "velocidad"). Cada cierto tiempo, las trampas y power-ups se volverán visibles por unos segundos para recordar a los usuarios donde están, aunque permanecerán activos estén visibles u ocultos. Al colisionar con un muro, ya sean los naturales de la arena o los generados por los **vehículos** (incluido el propio) o con una trampa, el **vehículo** se estrellará y finalizará su participación en la arena, el jugador quedará como un observador pasivo de la acción.
 
 * Cuando todos los jugadores hayan muerto, volverán al hall de la partida donde verán las puntuaciones obtenidas y, si no deciden salirse, entrarán en la siguiente arena, repitiendo la mecánica del punto anterior. Si el jugador decide salir de la partida, volverá al hall del videojuego dónde podrá unirse a otra partida.
-
-### Directrices de jugabilidad
-
-* El juego debe transmitir sensación de velocidad, de ahí limitar la velocidad mínima.
-* Al ser partidas rápidas, el jugador que pierde no se aburrirá viendo cómo juegan los demás.
-* El tiempo de espera en los halls de las partidas debería minimizarse, también las transiciones entre las arenas.
-* Los power-ups deben representar una ventaja, pero tener limitado su tiempo de uso para no ser completamente determinantes.
-* Debe haber un límite en el número de power-ups que el usuario puede llevar.
-
-### Objetivos y recompensas
-
-El videojuego, al pertenecer al género arcade, motivará al jugador dándole una puntuación (que se calculará en base a determinados elementos como explicamos en el apartado "Puntuación"). Esto incitará a que el mismo usuario se quiera superar a sí mismo jugando una y otra vez. A su vez, a ser un juego online, el factor competitivo será otro de los factores que anima a los jugadores a, no sólo jugar para mejorar contra sí mismos, sino para vencer a sus rivales.
-
-| Objetivos | Recompensas | Niveles de dificultad |
-| :-------- | :---------- | :-------------------- |
-| Vencer durante las diferentes rondas y quedar como ganador de la partida | La recompensa de seguir jugando a lo largo de la partida y no abandonar será obtener una puntuación mayor, ya que a más rondas, más puntos; para poder ser reconocido como ganador de la partida. | El nivel de dificultad dependerá de la habilidad del propio jugador y de la habilidad de los usuarios contra los que se enfrente. Se intentará poner un terreno neutro en el que el equilibrio de la partida sea roto por los propios jugadores. |
-
-### Power-ups
-Death Race contará con varios Power-ups que harán más disfrutable y entretenidas las partidas. Estos Power-ups estarán distribuidos por el mapa de manera que cualquiera de los usuarios podrá cogerlos. Los Power-ups se podrán recoger y utilizar cuando el jugador crea oportuno, no siendo obligatorio ni automático su uso tras tocarlos.
-
-Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localización en el mapa. A su vez, se cambiarán de objetos cada que se acabe una ronda.
-
-| Nombre | Descripción| Efecto |
-| :----- | :--------- | :----- |
-| Spark Drink | Bebida energética de color amarillo de uno de los patrocinadores: Sparky S.A. | Aumenta en x1,5 la velocidad del usuario durante 3 segundos |
-| Gummy Bomb | Pequeña bomba que no se puede lanzar por su componente pegajoso | Afecta a los usuarios que estén a una casilla de distancia de quien la activa |
-| Mirror Shield | Armadura naranja con varios espejos que reflejan cualquier efecto enemigo | Devuelve el efecto de otro Power-up al usuario que lo lanzó |
-| Strings' Puppet | Cuerdas de una marioneta vieja, pero que se conservan en perfecto estado | Cambias de dirección a un enemigo 90º a la izquierda o a la derecha, en función de lo que quiera el usuario.|
-| Sharp Knife | Cuchillo afilado. Un arma bastante común en los barrios bajos de Vumex | Se lanza un cuchillo en línea recta que mata a un enemigo si lo impacta |
-| Poison of Wisdom | Pócima venenosa de color verde que se da a presos cuando se quiere que confiesen | Desvela todas las trampas del mapa a cambio de quitar 500 puntos |
-| Laser shot | Arma blanca y azul usada por los mejores guerreros de Vumex. Dispara un láser rojo que disuelve al enemigo al instante | Tiene 3 disparos que avanzan en línea recta. Una vez usados los tres, el usuario muere |
-| Commanded Missile | Gran misil tele-dirigido que persigue se lanza sobre un punto | Misil que sólo se puede usar si se va último en la partida y se han completado más de 3 rondas. Se eligen un punto en el mapa y explota todo lo que haya en ese y los 8 puntos que le rodean, ya sean trampas, estelas, muros o enemigos. |
-| Ghost Coat | Capa encantada que usaban los ladrones de guante blanco para atracar bancos o joyerías | Al ponerte la capa, puedes atravesar muros y estelas durante los 5 segundos que duran. Tampoco se activan las trampas por las que pases |
-| Drill Horn | Cuerno metálico que se puede colocar en el casco de la equipación | Permite atravesar, rompiendo, hasta tres bloques de muro. |
-| Friendship present | Caja de regalo que se da a alguien cuando se quiere reforzar la amistad | Se elije un punto aleatorio del mapa y sale un Power-Up (distinto a este) aleatorio también. |
-| Time Wizard | Pequeño reloj rojo que puede controlar el tiempo | Reduces a x0.5 la velocidad de uno de los jugadores. Este se elige de forma aleatoria. |
-
 
 ### Mecánicas
 
@@ -124,16 +95,13 @@ Mecánicas de juego:
 * El vehículo que cae en una trampa explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
 * La puntuación se va acumulando a lo largo de las distintas **arenas** jugadas en una **partida**.
 
+### Objetivos y recompensas
 
-#### Características de personajes
-| Personaje | Movimiento / Habilidades / Acciones |
-| :-------- | :---------------------------------- |
-| Name of character | List the characters abilities & how the player can perform them |
+El videojuego, al pertenecer al género arcade, motivará al jugador dándole una puntuación (que se calculará en base a determinados elementos como explicamos en el apartado "Puntuación"). Esto incitará a que el mismo usuario se quiera superar a sí mismo jugando una y otra vez. A su vez, a ser un juego online, el factor competitivo será otro de los factores que anima a los jugadores a, no sólo jugar para mejorar contra sí mismos, sino para vencer a sus rivales.
 
-#### Modos de juego
-| Modo de juego | Descripción |
-| :------------------------- | :---------- |
-| Game Mode / Difficulty Name | Describe the objectives, hazards in the game mode. And discuss how the player progresses from level to level |
+| Objetivos | Recompensas | Niveles de dificultad |
+| :-------- | :---------- | :-------------------- |
+| Vencer durante las diferentes rondas y quedar como ganador de la partida | La recompensa de seguir jugando a lo largo de la partida y no abandonar será obtener una puntuación mayor, ya que a más rondas, más puntos; para poder ser reconocido como ganador de la partida. | El nivel de dificultad dependerá de la habilidad del propio jugador y de la habilidad de los usuarios contra los que se enfrente. Se intentará poner un terreno neutro en el que el equilibrio de la partida sea roto por los propios jugadores. |
 
 #### Sistema de puntuación
 | Elemento de puntuación | Descripción | Puntos dados |
@@ -147,6 +115,26 @@ La puntuación estará formada por tres elementos: la estela, las bajas y el gan
 De la manera establecida, por cada metro cubierto de estela, el jugador obtendrá 10 puntos; por cada asesinato obtendrá 250 puntos y por ser ganador de la arena se obtendrá 500 puntos. La suma de todos estos valores al final de todas las rondas hará lo llamado como puntuación y quien tenga una mayor puntuación será el ganador de la partida.
 
 *Nota*: todos estos valores son relativos y se cambiarán (si fuera necesario) en función de la longitud de los escenarios, la dificultad (o facilidad) para derrotar y diferentes valores para dar una jugabilidad más justa y equilibrada.
+
+### Power-ups
+Death Race contará con varios Power-ups que harán más disfrutable y entretenidas las partidas. Estos Power-ups estarán distribuidos por el mapa de manera que cualquiera de los usuarios podrá cogerlos. Los Power-ups se podrán recoger y utilizar cuando el jugador crea oportuno, no siendo obligatorio ni automático su uso tras tocarlos.
+
+Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localización en el mapa. A su vez, se cambiarán de objetos cada que se acabe una ronda.
+
+| Nombre | Descripción| Efecto |
+| :----- | :--------- | :----- |
+| Spark Drink | Bebida energética de color amarillo de uno de los patrocinadores: Sparky S.A. | Aumenta en x1,5 la velocidad del usuario durante 3 segundos |
+| Gummy Bomb | Pequeña bomba que no se puede lanzar por su componente pegajoso | Afecta a los usuarios que estén a una casilla de distancia de quien la activa |
+| Mirror Shield | Armadura naranja con varios espejos que reflejan cualquier efecto enemigo | Devuelve el efecto de otro Power-up al usuario que lo lanzó |
+| Strings' Puppet | Cuerdas de una marioneta vieja, pero que se conservan en perfecto estado | Cambias de dirección a un enemigo 90º a la izquierda o a la derecha, en función de lo que quiera el usuario.|
+| Sharp Knife | Cuchillo afilado. Un arma bastante común en los barrios bajos de Vumex | Se lanza un cuchillo en línea recta que mata a un enemigo si lo impacta |
+| Poison of Wisdom | Pócima venenosa de color verde que se da a presos cuando se quiere que confiesen | Desvela todas las trampas del mapa a cambio de quitar 500 puntos |
+| Laser shot | Arma blanca y azul usada por los mejores guerreros de Vumex. Dispara un láser rojo que disuelve al enemigo al instante | Tiene 3 disparos que avanzan en línea recta. Una vez usados los tres, el usuario muere |
+| Commanded Missile | Gran misil tele-dirigido que persigue se lanza sobre un punto | Misil que sólo se puede usar si se va último en la partida y se han completado más de 3 rondas. Se eligen un punto en el mapa y explota todo lo que haya en ese y los 8 puntos que le rodean, ya sean trampas, estelas, muros o enemigos. |
+| Ghost Coat | Capa encantada que usaban los ladrones de guante blanco para atracar bancos o joyerías | Al ponerte la capa, puedes atravesar muros y estelas durante los 5 segundos que duran. Tampoco se activan las trampas por las que pases |
+| Drill Horn | Cuerno metálico que se puede colocar en el casco de la equipación | Permite atravesar, rompiendo, hasta tres bloques de muro. |
+| Friendship present | Caja de regalo que se da a alguien cuando se quiere reforzar la amistad | Se elije un punto aleatorio del mapa y sale un Power-Up (distinto a este) aleatorio también. |
+| Time Wizard | Pequeño reloj rojo que puede controlar el tiempo | Reduces a x0.5 la velocidad de uno de los jugadores. Este se elige de forma aleatoria. |
 
 ### Diseño de los niveles
 
@@ -181,8 +169,30 @@ Para Death Race, hemos elegido una distribución de teclado clásica, usamos las
 | 2 | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la derecha.|
 | 3 | Al pulsar esta Tecla, se usará el Powerup seleccionado por el segundo jugador.|
 
-### Estética e interfaz de usuario
+## Estética e interfaz de usuario
 
-Discuss the design techniques to be used. Describe the look & shape of the characters, environment and pathways. Will the game look realistic or have some other art style. Discuss what type of theme the game will have & what type of emotional impact you are hoping players experience. Discuss how the player’s gestures/interactivity has an affect on the visual experience. 
+La estética general del videojuego será la de un arcade clásico, con gráficos PixelArt.
 
-Present a general overview of the UI. How will the buttons be laid out, how will the HUD work, how does the menu system function, and so on. It is a good idea to insert photos, diagrams or concept art to help explain the UI.
+### Pantalla de Inicio
+
+Pantalla de inicio del videojuego, presenta el menú principal con las opciones para entrar a la lista de partidas, ver las puntuaciones, configurar el videojuego y salir de este.
+
+![Inicio](https://user-images.githubusercontent.com/5584976/66340561-b1696380-e945-11e9-9919-563b3fac2f91.png)
+
+### Lista de partidas
+
+Desde esta pantalla se verán las partidas en juego. El jugador tendrá la opción de unirse a las partidas que estén disponibles, y la de crear una partida nueva.
+
+![Lista de partidas](https://user-images.githubusercontent.com/5584976/66340625-dbbb2100-e945-11e9-8c89-a54833de116e.png)
+
+### Hall de partida
+
+Esta es la pantalla de espera mientras los jugadores necesarios se unen a nuestra partida. En ella se verán ekl nombre de la partida y el número de jugadores mínimo, los jugadores actuales y el color elegido por cada uno.
+
+![Hall partida](https://user-images.githubusercontent.com/5584976/66340622-db228a80-e945-11e9-93bf-9f3bae6c76fd.png)
+
+### Juego
+
+Esta es la pantalla del juego. Además de las motos y demás elementos del juego, el jugador podrá ver su puntuación actual y los powerups que ha recogido con las teclas de acceso a estos.
+
+![Juego - Arena](https://user-images.githubusercontent.com/5584976/66340623-dbbb2100-e945-11e9-93eb-f7303094bdbb.png)
