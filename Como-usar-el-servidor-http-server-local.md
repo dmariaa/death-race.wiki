@@ -5,22 +5,22 @@ Instrucciones de instalación:
 
 https://nodejs.org/en/download/
 
-2.- Clonar el proyecto death-race.
+2.- Instalar de forma global http-server
+
+```
+npm install -g http-server
+```
+
+3.- Clonar el proyecto death-race.
 
 ```
 git clone git@github.com:dmariaa/death-race.git
 ```
 
-3.- Dentro del proyecto, instalar http-server
-
-```
-cd death-race
-npm install http-server
-```
-
 Una vez instalado, para servir la aplicación cliente desde el directorio del proyecto:
 
 ```shell-script
+cd death-race
 http-server client
 ```
 
