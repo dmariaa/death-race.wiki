@@ -177,13 +177,19 @@ La estética general del videojuego será la de un arcade clásico, con gráfico
 
 Pantalla de inicio del videojuego, presenta el menú principal con las opciones para entrar a la lista de partidas, ver las puntuaciones, configurar el videojuego y salir de este.
 
-![Inicio](https://user-images.githubusercontent.com/5584976/66340561-b1696380-e945-11e9-9919-563b3fac2f91.png)
+![Inicio](https://user-images.githubusercontent.com/5584976/66351528-00bb8e00-e95e-11e9-976a-725874719d05.png)
 
 ### Lista de partidas
 
 Desde esta pantalla se verán las partidas en juego. El jugador tendrá la opción de unirse a las partidas que estén disponibles, y la de crear una partida nueva.
 
 ![Lista de partidas](https://user-images.githubusercontent.com/5584976/66340625-dbbb2100-e945-11e9-8c89-a54833de116e.png)
+
+### Nueva partida
+
+En esta pantalla se configurará el nombre y número mínimo de jugadores al crear una nueva partida.
+
+![Nueva partida](https://user-images.githubusercontent.com/5584976/66351400-c3ef9700-e95d-11e9-93a1-8e4e7313e15c.png)
 
 ### Hall de partida
 
