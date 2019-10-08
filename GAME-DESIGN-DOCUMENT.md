@@ -213,4 +213,6 @@ Esta es la pantalla del juego. Además de las motos y demás elementos del juego
 
 ### Vehículos, trampas, power-ups
 
-![death-race-bike](https://user-images.githubusercontent.com/5584976/66416872-18971e80-e9ff-11e9-8e7b-176e642db286.png)
+#### Vehículos
+
+![Jer_vehicles_design](https://user-images.githubusercontent.com/5584976/66419353-492d8700-ea04-11e9-9554-c5376e730a2a.png)
