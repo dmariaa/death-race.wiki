@@ -82,7 +82,7 @@ Mecánicas de juego:
 * El vehículo que cae en una trampa explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
 * La puntuación se va acumulando a lo largo de las distintas **arenas** jugadas en una **partida**.
 
-### Objetivos y recompensas
+#### Objetivos y recompensas
 
 El videojuego, al pertenecer al género arcade, motivará al jugador dándole una puntuación (que se calculará en base a determinados elementos como explicamos en el apartado "Puntuación"). Esto incitará a que el mismo usuario se quiera superar a sí mismo jugando una y otra vez. A su vez, a ser un juego online, el factor competitivo será otro de los factores que anima a los jugadores a, no sólo jugar para mejorar contra sí mismos, sino para vencer a sus rivales.
 
@@ -91,6 +91,7 @@ El videojuego, al pertenecer al género arcade, motivará al jugador dándole un
 | Vencer durante las diferentes rondas y quedar como ganador de la partida | La recompensa de seguir jugando a lo largo de la partida y no abandonar será obtener una puntuación mayor, ya que a más rondas, más puntos; para poder ser reconocido como ganador de la partida. | El nivel de dificultad dependerá de la habilidad del propio jugador y de la habilidad de los usuarios contra los que se enfrente. Se intentará poner un terreno neutro en el que el equilibrio de la partida sea roto por los propios jugadores. |
 
 #### Sistema de puntuación
+
 | Elemento de puntuación | Descripción | Puntos dados |
 | :--------------------- | :---------- | :------------|
 | Estela | El usuario va sumando puntos según su estela se va haciendo más larga | 10 puntos por cada metro recorrido |
@@ -103,7 +104,7 @@ De la manera establecida, por cada metro cubierto de estela, el jugador obtendr�
 
 *Nota*: todos estos valores son relativos y se cambiarán (si fuera necesario) en función de la longitud de los escenarios, la dificultad (o facilidad) para derrotar y diferentes valores para dar una jugabilidad más justa y equilibrada.
 
-### Power-ups
+#### Power-ups
 Death Race contará con varios Power-ups que harán más disfrutable y entretenidas las partidas. Estos Power-ups estarán distribuidos por el mapa de manera que cualquiera de los usuarios podrá cogerlos. Los Power-ups se podrán recoger y utilizar cuando el jugador crea oportuno, no siendo obligatorio ni automático su uso tras tocarlos.
 
 Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localización en el mapa. A su vez, se cambiarán de objetos cada que se acabe una ronda.
@@ -123,7 +124,7 @@ Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localiza
 | Friendship present | Caja de regalo que se da a alguien cuando se quiere reforzar la amistad | Se elije un punto aleatorio del mapa y sale un Power-Up (distinto a este) aleatorio también. |
 | Time Wizard | Pequeño reloj rojo que puede controlar el tiempo | Reduces a x0.5 la velocidad de uno de los jugadores. Este se elige de forma aleatoria. |
 
-### Diseño de los niveles
+#### Diseño de los niveles
 
 Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma aleatoria. Para que el jugador no sepa en ningún momento dónde se encuentran los Powerups o las trampas, se optará por que estas aparezcan de forma aleatoria por el mapa. 
 
@@ -135,7 +136,7 @@ Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma a
 | Nivel 4 |  |
 | Nivel 5 |  |
 
-### Esquema de control
+#### Esquema de control
 
 Para Death Race, hemos elegido una distribución de teclado clásica. Al soportar dos jugadores en el mismo teclado, usamos las teclas QWEASD para controlar la moto 1 y sus power-ups, para el segundo jugador usaremos las teclas de cursor y las teclas ",", "." y "-" para las mismas acciones.
 
@@ -180,36 +181,36 @@ El juego presentaría al usuario:
 * Cuando todos los jugadores hayan muerto, volverán al hall de la partida donde verán las puntuaciones obtenidas y, si no deciden salirse, entrarán en la siguiente arena, repitiendo la mecánica del punto anterior. Si el jugador decide salir de la partida, volverá al hall del videojuego dónde podrá unirse a otra partida.
 
 
-### Pantalla de Inicio
+#### Pantalla de Inicio
 
 Pantalla de inicio del videojuego, presenta el menú principal con las opciones para entrar a la lista de partidas, ver las puntuaciones, configurar el videojuego y salir de este.
 
 ![Inicio](https://user-images.githubusercontent.com/5584976/66351528-00bb8e00-e95e-11e9-976a-725874719d05.png)
 
-### Lista de partidas
+#### Lista de partidas
 
 Desde esta pantalla se verán las partidas en juego. El jugador tendrá la opción de unirse a las partidas que estén disponibles, y la de crear una partida nueva.
 
 ![Lista de partidas](https://user-images.githubusercontent.com/5584976/66340625-dbbb2100-e945-11e9-8c89-a54833de116e.png)
 
-### Nueva partida
+#### Nueva partida
 
 En esta pantalla se configurará el nombre y número mínimo de jugadores al crear una nueva partida.
 
 ![Nueva partida](https://user-images.githubusercontent.com/5584976/66351400-c3ef9700-e95d-11e9-93a1-8e4e7313e15c.png)
 
-### Hall de partida
+#### Hall de partida
 
 Esta es la pantalla de espera mientras los jugadores necesarios se unen a nuestra partida. En ella se verán ekl nombre de la partida y el número de jugadores mínimo, los jugadores actuales y el color elegido por cada uno.
 
 ![Hall partida](https://user-images.githubusercontent.com/5584976/66340622-db228a80-e945-11e9-93bf-9f3bae6c76fd.png)
 
-### Juego
+#### Juego
 
 Esta es la pantalla del juego. Además de las motos y demás elementos del juego, el jugador podrá ver su puntuación actual y los powerups que ha recogido con las teclas de acceso a estos.
 
 ![Juego - Arena](https://user-images.githubusercontent.com/5584976/66340623-dbbb2100-e945-11e9-93eb-f7303094bdbb.png)
 
-### Vehículos
+### Vehículos, trampas, power-ups
 
 ![death-race-bike](https://user-images.githubusercontent.com/5584976/66416872-18971e80-e9ff-11e9-8e7b-176e642db286.png)
