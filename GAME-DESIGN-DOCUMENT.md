@@ -71,27 +71,28 @@ El juego presentaría al usuario:
 
 Modo de juego:
 
-* El juego se jugará en partidas de 2 a 4 jugadores, todos contra todos. 
+* El juego se jugará en partidas de 2 a 4 jugadores (exploraremos la opción de soportar mas, hasta 8n por ejemplo), todos contra todos. 
 
 Partidas:
 
 * El servidor permitirá a cualquier usuario crear una nueva partida.
-* En cada partida se jugará un número *infinito* de arenas, mientras el número de jugadores mínimo siga activo en la partida.
+* En cada partida se jugará un número *infinito* de rondas, mientras el número de jugadores mínimo siga activo en la partida.
 * Las partidas disponibles, las que se están jugando y las terminadas se listarán en el videojuego.
-* Un usuario podrá solicitar unirse a una partida que no haya comenzado aún, y/o que no se encuentre completa. Cuando un jugador entre en una partida activa que no está completa deberá esperar a que termine la *arena* actual para jugar.
+* Un usuario podrá solicitar unirse a una partida que no haya comenzado aún, y/o que no se encuentre completa. Cuando un jugador entre en una partida activa que no está completa deberá esperar a que termine la ronda actual para jugar.
 * Cuando se complete el número mínimo (a elegir por el creador de la partida entre 2 y 4 jugadores) de jugadores activos en una partida, esta dará comienzo automáticamente.
 
 Mecánicas de juego:
 
-* Cada jugador conduce un *vehículo (por definir si son coches, motos, ...)* por la **arena** del videojuego. 
+* Cada jugador conduce un *vehículo* por la **arena** del videojuego. 
 * El vehículo se mueve en linea recta, los giros son de 90 grados siempre, es decir el vehículo se mueve en dirección norte o sur o este u oeste. 
-* El jugador controla la dirección del vehículo, su velocidad (máxima y mínima, no se puede detener) y la activación/desactivación de power-ups.
+* El jugador controla la dirección del vehículo, su velocidad (se puede frenar la moto, hasta una velocidad mínima establecida, no se puede detener) y la ejecución de los power-ups.
 * El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
 * Además de las estelas, en la **arena** puede haber **muros** naturales (incluidos los límites de la arena).
 * El vehículo que choca contra una estela o un muro, explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
-* La longitud de la estela determina la puntuación del jugador, el último que queda *vivo* se suma los puntos de todos los jugadores oponentes.
+* La longitud de la estela determina la puntuación del jugador. El último jugador vivo, ganador de la ronda, recibe una cantidad de puntos extra.
 * En la arena hay trampas y power-ups ocultos. Cada *cierto tiempo (por definir)* se muestran durante *unos segundos (por definir)* las trampas y los power-ups tras los cuales estos se vuelven a ocultar. El vehículo puede recoger un power-up o caer en una trampa esté visible o no.
 * El vehículo que recoge un power-up puede usarlo en esta arena o en las siguientes, mientras el power-up *siga vivo (definir una duración máxima, o un numero de balas máximo, ... en función del power-up)*.
+* Cada vehículo dispone de 3 slots para almacenar power-ups, no puede recoger y llevar mas de 3 al mismo tiempo.
 * El vehículo que cae en una trampa explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
 * La puntuación se va acumulando a lo largo de las distintas **arenas** jugadas en una **partida**.
 
@@ -150,24 +151,31 @@ Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma a
 
 ### Esquema de control
 
-Para Death Race, hemos elegido una distribución de teclado clásica, usamos las teclas WASD para controlar la moto y QER para los Powerups. Por otro lado, al tratarse de un juego que nos permite jugar en local, también definimos cuales son las teclas del mismo, usando las flechas de dirección del teclado para controlar la moto y las teclas 123 del teclado numérico para los Powerups.
+Para Death Race, hemos elegido una distribución de teclado clásica. Al soportar dos jugadores en el mismo teclado, usamos las teclas QWEASD para controlar la moto 1 y sus power-ups, para el segundo jugador usaremos las teclas de cursor y las teclas ",", "." y "-" para las mismas acciones.
+
+Existirá la posibilidad de jugar usando un mando de control.
+
+Para el jugador 1:
 
 | Botón | Acción |
 | :---- | :----- |
-| W | Al pulsar esta Tecla, la moto acelerará hasta que soltemos el botón o llegue al límite de velocidad.|
-| S | Al pulsar esta Tecla, la moto desacelerará hasta que soltemos el botón o llegue a la velocidad mínima.|
+| S | Freno. Desacelera hasta la velocidad mínima, que se mantiene mientras la tecla siga pulsada. |
 | D | Al pulsar esta Tecla, la moto girará 90º hacia la derecha.|
 | A | Al pulsar esta Tecla, la moto girará 90º hacia la izquierda.|
-| Q | Al pulsar esta Tecla, se cambiará la selección del Powerup hacia la izquierda.|
-| E | Al pulsar esta Tecla, se cambiará la selección del Powerup hacia la derecha.|
-| R | Al pulsar esta Tecla, se usará el Powerup seleccionado.|
-| ↑ | Al pulsar esta Tecla, la moto del segundo jugador acelerará hasta que soltemos el botón o llegue al límite de velocidad.|
-| ↓ | Al pulsar esta Tecla, la moto del jugador desacelerará hasta que soltemos el botón o llegue a la velocidad mínima.|
+| Q | Al pulsar esta Tecla, se lanza el power-up almacenado en el primer slot. |
+| W | Al pulsar esta Tecla, se lanza el power-up almacenado en el segundo slot. |
+| E | Al pulsar esta Tecla, se lanza el power-up almacenado en el tercer slot. |
+
+Para el jugador 2:
+
+| Botón | Acción |
+| :---- | :----- |
+| ↓ | Freno. Desacelera hasta la velocidad mínima, que se mantiene mientras la tecla siga pulsada. |
 | ← | Al pulsar esta Tecla, la moto del segundo jugador girará 90º hacia la izquierda.|
 | → | Al pulsar esta Tecla, la moto del segundo jugador girará 90º hacia la derecha.|
-| 1 | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la izquierda.|
-| 2 | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la derecha.|
-| 3 | Al pulsar esta Tecla, se usará el Powerup seleccionado por el segundo jugador.|
+| , | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la izquierda.|
+| . | Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la derecha.|
+| - | Al pulsar esta Tecla, se usará el Powerup seleccionado por el segundo jugador.|
 
 ## Estética e interfaz de usuario
 
