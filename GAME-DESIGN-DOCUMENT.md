@@ -2,26 +2,26 @@
 
 Death Race es un juego arcade multijugador basado en la carrera de motos de luz (light cycles) que aparece en la película Tron en su edición clásica de 1982. Tomando como referencia este clásico del cine de videojuegos, el jugador conducirá una moto por una **arena** donde dejará a su paso una estela que funcionará como barrera para el resto de competidores, aunque está no será la única opción que se le presentará para poder alcanzar la victoria. En nuestra revisión hemos decidido añadir escenarios algo mas complejos, además de trampas y power-ups que permitirán al jugador aplicar ciertas estrategias a la hora de vencer a sus oponentes, mejorando la experiencia de juego. 
 
-## Resumen del juego
+### Resumen del juego
 
 En Death Race hasta 4 jugadores se enfrentaran entre ellos a lo largo de varias rondas con el fin de ganar la copa del campeón. Se trata de un juego arcade competitivo online que estará disponible en ordenador. Circulamos a través del mapa de manera que dejamos estelas contra las que otros jugadores pueden chocar y morir.
 
-## Género
+### Género
 
 El videojuego se podría clasificar dentro de los siguientes géneros:
 * **Arcade** es el principal género en que encaja el videojuego. Aspectos como su acción rápida, el ranking de jugadores junto con la puntuación más alta lo encajan principalmente dentro de esta categoría.
 * Por sus características de lucha a "muerte" entre los distintos jugadores presenta rasgos de **Beat'em up**.
 * Los powerups y trampas también dotan a este videojuego de un cierto carácter **Estratégico**, aunque es posible jugar el videojuego sin necesidad de estrategia alguna.
 
-## Plataformas
+### Plataformas
 
 En principio, para la única plataforma para la que estaría sería ordenador.
 
-## Audiencia objetivo
+### Audiencia objetivo
 
 Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90 y las máquinas arcade. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. Todos los jugadores que disfruten de los arcades más clásicos disfrutarán de este juego.
 
-## Historia y personajes
+### Historia y personajes
 
 En el planeta de Vumex, existía un problema de superpoblación en los barrios bajos. La gente vivía en la pobreza y dentro de los suburbios había muchos robos y delincuencia. Para acabar con este problema y poder hacer ingreso con los necesitados, la élite de Vumex ideó un deporte extremo en el que se matarían entre ellos. Este juego se nombró Death Race.
 
