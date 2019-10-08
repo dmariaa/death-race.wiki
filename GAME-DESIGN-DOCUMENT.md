@@ -1,10 +1,10 @@
 ## Análisis del videojuego
 
-Death Race es un juego arcade multijugador en el que se apuesta por modernizar uno de los géneros iniciales de la industria. Tomando como referencia clásicos como 'Snake', el jugador podrá dejar una estela que funcionará como barrera para el resto de competidores, aunque está no será la única opción que se le presentará para poder alcanzar la victoria. Libertad y competitividad serán las grandes bases sobre las que se asentará el desarrollo, buscando ofrecer la experiencia más divertida posible.
+Death Race es un juego arcade multijugador basado en la carrera de motos de luz (light cycles) que aparece en la película Tron en su edición clásica de 1982. Tomando como referencia este clásico del cine de videojuegos, el jugador conducirá una moto por una **arena** donde dejará a su paso una estela que funcionará como barrera para el resto de competidores, aunque está no será la única opción que se le presentará para poder alcanzar la victoria. En nuestra revisión hemos decidido añadir escenarios algo mas complejos, además de trampas y power-ups que permitirán al jugador aplicar ciertas estrategias a la hora de vencer a sus oponentes, mejorando la experiencia de juego. 
 
 ## Resumen del juego
 
-En Death Race hasta 4 jugadores se enfrentaran entre ellos con el fin de ganar la copa del campeón. Se trata de un juego arcade competitivo online que estará disponible en ordenador. Circulamos a través del mapa de manera que dejamos estelas contra las que otros jugadores pueden chocar y morir. El juego consta de 2 modos: tablero y circuito (obstáculos por el mapa).
+En Death Race hasta 4 jugadores se enfrentaran entre ellos a lo largo de varias rondas con el fin de ganar la copa del campeón. Se trata de un juego arcade competitivo online que estará disponible en ordenador. Circulamos a través del mapa de manera que dejamos estelas contra las que otros jugadores pueden chocar y morir.
 
 ## Género
 
@@ -19,9 +19,7 @@ En principio, para la única plataforma para la que estaría sería ordenador.
 
 ## Audiencia objetivo
 
-Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90 y las máquinas arcade. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. 
-
-Por último, podemos decir que los jóvenes jugadores, o aquellas personas que juegan de forma casual a los videojuegos, no serían el público objetivo del mismo. El primero es descartado por el componente violento del título y el segundo debido a que no están acostumbrados a este título podrían sentir rechazo.
+Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90 y las máquinas arcade. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. Todos los jugadores que disfruten de los arcades más clásicos disfrutarán de este juego.
 
 ## Historia y personajes
 
@@ -53,25 +51,13 @@ En el juego participan un mínimo de 2 jugadores y un máximo de 4 *(revisar)*
 * Los power-ups deben representar una ventaja, pero tener limitado su tiempo de uso para no ser completamente determinantes.
 * Debe haber un límite en el número de power-ups que el usuario puede llevar.
 
-### Experiencia de usuario
-
-El juego presentaría al usuario:
-
-* Un "hall" del juego desde el cual podrá ver las partidas disponibles o crear una partida nueva. También podrá acceder a las estadísticas del videojuego y a las opciones de configuración. También podrá personalizar sus características *(en este momento su alias nada más)*
-
-* Al crear una nueva partida o unirse a una, el jugador accederá al "hall" de la partida. En está pantalla realizará la espera mientras se unen el resto de jugadores, podrá ver los jugadores que ya se han unido, elegir su "color" para esta partida. *(Ver la posibilidad de incluir un chat)*
-
-* Cuando se hayan conectado todos los jugadores, el juego dará paso a la "arena" de juego. En primer lugar mostrará la arena con la posición de partida de todos los jugadores, la situación de las trampas y power-ups. Una cuenta atrás dará la salida. En el momento del arranque, cuando el contador llegue a cero, las trampas y power-ups se ocultarán, aunque permanecerán activos en la arena. Los **vehículos** se pondrán en marcha. El jugador podrá controlar la dirección de la moto (giros de 90º, siempre en linea recta) y la velocidad (con una velocidad mínima y una máxima, no se debe perder la sensación de "velocidad"). Cada cierto tiempo, las trampas y power-ups se volverán visibles por unos segundos para recordar a los usuarios donde están, aunque permanecerán activos estén visibles u ocultos. Al colisionar con un muro, ya sean los naturales de la arena o los generados por los **vehículos** (incluido el propio) o con una trampa, el **vehículo** se estrellará y finalizará su participación en la arena, el jugador quedará como un observador pasivo de la acción.
-
-* Cuando todos los jugadores hayan muerto, volverán al hall de la partida donde verán las puntuaciones obtenidas y, si no deciden salirse, entrarán en la siguiente arena, repitiendo la mecánica del punto anterior. Si el jugador decide salir de la partida, volverá al hall del videojuego dónde podrá unirse a otra partida.
-
 ### Mecánicas
 
 #### Resumen de las mecánicas
 
 Modo de juego:
 
-* El juego se jugará en partidas de 2 a 4 jugadores (exploraremos la opción de soportar mas, hasta 8n por ejemplo), todos contra todos. 
+* El juego se jugará en partidas de 2 a 4 jugadores (exploraremos la opción de soportar mas, hasta 8 por ejemplo), *todos contra todos*. 
 
 Partidas:
 
@@ -181,6 +167,19 @@ Para el jugador 2:
 
 La estética general del videojuego será la de un arcade clásico, con gráficos PixelArt.
 
+### Experiencia de usuario
+
+El juego presentaría al usuario:
+
+* Un "hall" del juego desde el cual podrá ver las partidas disponibles o crear una partida nueva. También podrá acceder a las estadísticas del videojuego y a las opciones de configuración. También podrá personalizar sus características *(en este momento su alias nada más)*
+
+* Al crear una nueva partida o unirse a una, el jugador accederá al "hall" de la partida. En está pantalla realizará la espera mientras se unen el resto de jugadores, podrá ver los jugadores que ya se han unido, elegir su "color" para esta partida. *(Ver la posibilidad de incluir un chat)*
+
+* Cuando se hayan conectado todos los jugadores, el juego dará paso a la "arena" de juego. En primer lugar mostrará la arena con la posición de partida de todos los jugadores, la situación de las trampas y power-ups. Una cuenta atrás dará la salida. En el momento del arranque, cuando el contador llegue a cero, las trampas y power-ups se ocultarán, aunque permanecerán activos en la arena. Los **vehículos** se pondrán en marcha. El jugador podrá controlar la dirección de la moto (giros de 90º, siempre en linea recta) y la velocidad (con una velocidad mínima y una máxima, no se debe perder la sensación de "velocidad"). Cada cierto tiempo, las trampas y power-ups se volverán visibles por unos segundos para recordar a los usuarios donde están, aunque permanecerán activos estén visibles u ocultos. Al colisionar con un muro, ya sean los naturales de la arena o los generados por los **vehículos** (incluido el propio) o con una trampa, el **vehículo** se estrellará y finalizará su participación en la arena, el jugador quedará como un observador pasivo de la acción.
+
+* Cuando todos los jugadores hayan muerto, volverán al hall de la partida donde verán las puntuaciones obtenidas y, si no deciden salirse, entrarán en la siguiente arena, repitiendo la mecánica del punto anterior. Si el jugador decide salir de la partida, volverá al hall del videojuego dónde podrá unirse a otra partida.
+
+
 ### Pantalla de Inicio
 
 Pantalla de inicio del videojuego, presenta el menú principal con las opciones para entrar a la lista de partidas, ver las puntuaciones, configurar el videojuego y salir de este.
@@ -210,3 +209,7 @@ Esta es la pantalla de espera mientras los jugadores necesarios se unen a nuestr
 Esta es la pantalla del juego. Además de las motos y demás elementos del juego, el jugador podrá ver su puntuación actual y los powerups que ha recogido con las teclas de acceso a estos.
 
 ![Juego - Arena](https://user-images.githubusercontent.com/5584976/66340623-dbbb2100-e945-11e9-93eb-f7303094bdbb.png)
+
+### Vehículos
+
+![death-race-bike](https://user-images.githubusercontent.com/5584976/66416872-18971e80-e9ff-11e9-8e7b-176e642db286.png)
