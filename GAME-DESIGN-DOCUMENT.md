@@ -132,9 +132,9 @@ El juego dispondrá de 5 arenas (en versión definitiva se podrían generar mas)
 | :---- | :---------- |
 | Arena 1 | ![death-race-nivel1](https://user-images.githubusercontent.com/5584976/66428846-1b057280-ea17-11e9-8c76-7d521c7b7996.png) |
 | Arena 2 | ![death-race-nivel2](https://user-images.githubusercontent.com/5584976/66428887-33758d00-ea17-11e9-8119-ea59b63ac33a.png) |
-| Arena 3 |  |
-| Arena 4 |  |
-| Arena 5 |  |
+| Arena 3 | ![Nivel_3 1](https://user-images.githubusercontent.com/5584976/66435047-3c209000-ea24-11e9-9474-9bc91dfda15d.png) |
+| Arena 4 | ![Nivel_4 1](https://user-images.githubusercontent.com/5584976/66435092-5195ba00-ea24-11e9-8fe4-bb0f0bd68197.png) |
+| Arena 5 | ![Nivel_5 1](https://user-images.githubusercontent.com/5584976/66435098-55294100-ea24-11e9-8431-ffadd8c9732f.png) |
 
 #### Esquema de control
 
