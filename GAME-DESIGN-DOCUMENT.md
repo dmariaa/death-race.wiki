@@ -126,15 +126,15 @@ Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localiza
 
 #### Diseño de los niveles
 
-Para los niveles van a haber hasta 5 niveles que van a ir apareciendo de forma aleatoria. Para que el jugador no sepa en ningún momento dónde se encuentran los Powerups o las trampas, se optará por que estas aparezcan de forma aleatoria por el mapa. 
+El juego dispondrá de 5 arenas (en versión definitiva se podrían generar mas) que aparecerán de forma aleatoria. Para que el jugador no sepa en ningún momento dónde se encuentran los Powerups o las trampas, se optará por que estas aparezcan de forma aleatoria por el mapa. 
 
 | Nivel | Descripción |
 | :---- | :---------- |
-| Nivel 1 |  |
-| Nivel 2 |  |
-| Nivel 3 |  |
-| Nivel 4 |  |
-| Nivel 5 |  |
+| Arena 1 | ![death-race-nivel1](https://user-images.githubusercontent.com/5584976/66428846-1b057280-ea17-11e9-8c76-7d521c7b7996.png) |
+| Arena 2 | ![death-race-nivel2](https://user-images.githubusercontent.com/5584976/66428887-33758d00-ea17-11e9-8119-ea59b63ac33a.png) |
+| Arena 3 |  |
+| Arena 4 |  |
+| Arena 5 |  |
 
 #### Esquema de control
 
@@ -216,3 +216,7 @@ Esta es la pantalla del juego. Además de las motos y demás elementos del juego
 #### Vehículos
 
 ![Jer_vehicles_design](https://user-images.githubusercontent.com/5584976/66419353-492d8700-ea04-11e9-9554-c5376e730a2a.png)
+
+#### Power-Ups
+
+![Power_ups_beta_1](https://user-images.githubusercontent.com/5584976/66428634-bfd38000-ea16-11e9-9bd7-24e711b9b85d.png)
