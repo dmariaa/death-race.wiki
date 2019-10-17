@@ -96,13 +96,13 @@ La estética general del videojuego es minimalista, todo con gráficos vectorial
 
 El juego presentaría al usuario:
 
-* Un "hall" del juego desde el cual podrá ver las partidas disponibles o crear una partida nueva. También podrá acceder a las estadísticas del videojuego y a las opciones de configuración. También podrá personalizar sus características *(en este momento su alias nada más)*
+* La pantalla principal a través de la cual el usuario podrá invitar a sus amigos, elegir modo de juego, elegir nombre y empezar la busqueda de partida.
 
-* Al crear una nueva partida o unirse a una, el jugador accederá al "hall" de la partida. En está pantalla realizará la espera mientras se unen el resto de jugadores, podrá ver los jugadores que ya se han unido, elegir su "color" para esta partida. *(Ver la posibilidad de incluir un chat)*
+* Al unirse los jugadores a un amigo, estos tendrán que esperar a que el "host" que es el que ha creado el grupo, empiece la busqueda de partida.
 
-* Cuando se hayan conectado todos los jugadores, el juego dará paso a la "arena" de juego. En primer lugar mostrará la arena con la posición de partida de todos los jugadores, la situación de las trampas y power-ups. Una cuenta atrás dará la salida. En el momento del arranque, cuando el contador llegue a cero, las trampas y power-ups se ocultarán, aunque permanecerán activos en la arena. Los **vehículos** se pondrán en marcha. El jugador podrá controlar la dirección de la moto (giros de 90º, siempre en linea recta) y la velocidad (con una velocidad mínima y una máxima, no se debe perder la sensación de "velocidad"). Cada cierto tiempo, las trampas y power-ups se volverán visibles por unos segundos para recordar a los usuarios donde están, aunque permanecerán activos estén visibles u ocultos. Al colisionar con un muro, ya sean los naturales de la arena o los generados por los **vehículos** (incluido el propio) o con una trampa, el **vehículo** se estrellará y finalizará su participación en la arena, el jugador quedará como un observador pasivo de la acción.
+* Una vez encontrada la partida, esta empieza directamente con los del mismo grupo en una zona aleatoria del mapa, si es en grupo todos los de mismo grupo tendrán el mismo color y se enfrentarán contra un número aleatorio de jugadores.
 
-* Cuando todos los jugadores hayan muerto, volverán al hall de la partida donde verán las puntuaciones obtenidas y, si no deciden salirse, entrarán en la siguiente arena, repitiendo la mecánica del punto anterior. Si el jugador decide salir de la partida, volverá al hall del videojuego dónde podrá unirse a otra partida.
+* Una vez muerto un jugador, la partida se acaba para este y para su grupo y tendrán que empezar de nuevo en otra partida desde cero.
 
 
 #### Pantalla de Inicio
