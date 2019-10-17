@@ -44,32 +44,28 @@ En el juego participan un mínimo de 2 jugadores y un máximo de indeterminado p
 
 #### Resumen de las mecánicas
 
-Modo de juego:
+Modos de juego:
 
-* El juego se jugará en partidas de varios jugadores, *todos contra todos*.
+* Classic Paper.io 2: juegas contra varias jugadores en un "todos contra todos" o en equipos.
+* Small Map: la mecánica no cambia con respecto al modo clásico, cambia el tamaño del mapa que es más pequeño.
+* Fast Speed: sigue con la misma mecánica que el modo clásico, pero el cubo que controlamos se mueve a una velocidad mayor de la normal, aumentando la dificultad del juego al ser más difícil de controlar.
 
 Partidas:
 
-* El servidor permitirá a cualquier usuario crear una nueva partida.
-* En cada partida se jugará un número *infinito* de rondas, mientras el número de jugadores mínimo siga activo en la partida.
-* Las partidas disponibles, las que se están jugando y las terminadas se listarán en el videojuego.
-* Un usuario podrá solicitar unirse a una partida que no haya comenzado aún, y/o que no se encuentre completa. Cuando un jugador entre en una partida activa que no está completa deberá esperar a que termine la ronda actual para jugar.
-* Cuando se complete el número mínimo (a elegir por el creador de la partida entre 2 y 4 jugadores) de jugadores activos en una partida, esta dará comienzo automáticamente.
+* El servidor permitirá a cualquier usuario crear un equipo e invitar a tus amigos.
+* En cada partida se jugará el tiempo que aguante el jugador. Son infinitas, cuando un jugador muere, este irá a otra partida pero la anterior sigue en funcionamiento y otro jugador puede unirse a la misma.
+* Al finalizar la partida, se le mostrará al jugador el rango en el que ha quedado, la zona que ha ocupado y el porcentaje de zona ocupada.
+* Se podrá empezar la busqueda de partida en cualquier momento, no hay número mínimo de jugadores ni de tiempo. Al ser partidas empezadas, la busqueda se hará dependiendo de la calidad de la conexión que tenga el jugador con respecto al servidor
+* Cuando el jugador llegué al primer lugar en el ranking, la partida no acaba sino que puede seguir jugando hasta su muerte.
 
 Mecánicas de juego:
 
-* Cada jugador conduce un *vehículo* por la **arena** del videojuego. 
-* El vehículo se mueve en linea recta, los giros son de 90 grados siempre, es decir el vehículo se mueve en dirección norte o sur o este u oeste. 
-* El jugador controla la dirección del vehículo, su velocidad (se puede frenar la moto, hasta una velocidad mínima establecida, no se puede detener) y la ejecución de los power-ups.
-* El vehículo va trazando una estela por donde va pasando, esta estela es un *muro* para todos los vehículos (incluido el mismo que genera la estela).
-* Además de las estelas, en la **arena** puede haber **muros** naturales (incluidos los límites de la arena).
-* El vehículo que choca contra una estela o un muro, explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
-* La longitud de la estela determina la puntuación del jugador. El último jugador vivo, ganador de la ronda, recibe una cantidad de puntos extra.
-* En la arena hay trampas y power-ups ocultos. Cada *cierto tiempo (por definir)* se muestran durante *unos segundos (por definir)* las trampas y los power-ups tras los cuales estos se vuelven a ocultar. El vehículo puede recoger un power-up o caer en una trampa esté visible o no.
-* El vehículo que recoge un power-up puede usarlo en esta arena o en las siguientes, mientras el power-up *siga vivo (definir una duración máxima, o un numero de balas máximo, ... en función del power-up)*.
-* Cada vehículo dispone de 3 slots para almacenar power-ups, no puede recoger y llevar mas de 3 al mismo tiempo.
-* El vehículo que cae en una trampa explota, y su jugador muere en esta arena, debiendo esperar a que termine esta arena para poder seguir jugando.
-* La puntuación se va acumulando a lo largo de las distintas **arenas** jugadas en una **partida**.
+* Cada jugador controla un cubo que va pintando el suelo mientras no sea la zona del color del jugador. 
+* El cubo se mueve en la dirección marcada por el jugador haciendo uso del ratón, limitado por el mapa que no es infinito sino que tiene unas barreras a su alrededor haciendo la forma de un círuculo.
+* El jugador puede acabar con otro si este pasa por la estela de dibujo cuando no está en su zona.
+* El jugador puede suicidarse si choca contra su propia estela sin estar en su zona.
+* El área dibujada por el cubo del color del jugador determina la puntuación de este, cuanta más área, mayor será la posición en el ranking global. 
+* La puntuación no se va acumulando en las distintas partidas. Cuando el jugador muere, este aparecerá en otro servidor con la puntuación reiniciada.
 
 #### Objetivos y recompensas
 
