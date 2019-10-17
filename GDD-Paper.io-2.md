@@ -1,3 +1,5 @@
+Faltan las mecánicas y la experiencia del usuario.
+
 ## Análisis del videojuego
 
 ### Resumen del juego
@@ -27,19 +29,16 @@ Este juego no tiene historia. Se comienza con una pantalla en la que escribes tu
 
 ### Resumen de jugabilidad
 
-El jugador controlará un vehículo que se desplaza por la arena en linea recta. Puede realizar giros de 90º a derecha e izquierda. A lo largo de su recorrido se va desplegando una estela/un muro. El corredor debe evitar chocar contra otro corredor, los muros naturales del escenario o los desplegados por los propios vehículos ya que esto supondrá un accidente que terminará su participación en la arena.
+El jugador controlará un cuadrado que se desplaza por la arena en cualquiera de los dos ejes. A lo largo de su recorrido se va desplegando una estela. El jugador debe evitar chocar contra la estela de otro jugador para no morir (o la de uno mismo) y, además, debe de tener cuidado de que no eliminen por completo su zona "de seguridad". No existen ninguna clase de Power-Up o trampas distribuidas por el mapa y no pasa nada si te chocas contra los límites del mismo. Además, en la zona inferior derecha aparece el mapa donde juegas mostrando en todo momento el espacio que has ocupado en él.
 
-En la arena encontrará trampas y ayudas por los que debe luchar con el resto de jugadores.
-
-En el juego participan un mínimo de 2 jugadores y un máximo de 4 (revisar)
+En el juego participan un mínimo de 2 jugadores y un máximo de indeterminado pero que suele rondar entre los 15 y 20 jugadores.
 
 ### Directrices de jugabilidad
 
-* El juego debe transmitir sensación de velocidad, de ahí limitar la velocidad mínima.
+* El juego debe transmitir sensación de peligro, de ahí que se elimine a un jugador si se ocupa su zona.
 * Al ser partidas rápidas, el jugador que pierde no se aburrirá viendo cómo juegan los demás.
-* El tiempo de espera en los halls de las partidas debería minimizarse, también las transiciones entre las arenas.
-* Los power-ups deben representar una ventaja, pero tener limitado su tiempo de uso para no ser completamente determinantes.
-* Debe haber un límite en el número de power-ups que el usuario puede llevar.
+* No hay prácticamente tiempo de espera, salvo poner tu nickname. La velocidad de respuesta es casi instantánea.
+
 
 ### Mecánicas
 
@@ -47,7 +46,7 @@ En el juego participan un mínimo de 2 jugadores y un máximo de 4 (revisar)
 
 Modo de juego:
 
-* El juego se jugará en partidas de 2 a 4 jugadores (exploraremos la opción de soportar mas, hasta 8 por ejemplo), *todos contra todos*.
+* El juego se jugará en partidas de varios jugadores, *todos contra todos*.
 
 Partidas:
 
@@ -79,50 +78,23 @@ El videojuego, al pertenecer al género arcade, motivará al jugador dándole un
 
 #### Sistema de puntuación
 
-
-La puntuación estará formada por tres elementos: la estela, las bajas y el ganador de cada ronda. Trazar una estela mayor dará más puntos al usuario. El usuario ganará diez puntos por cada metro cubierto de estela. A lo largo de las diferentes arenas se contabilizará las muertes causadas por un jugador, ya sea por su estela o por el efecto de un powerup. Finalmente el jugador que sobreviva a cada ronda será declarado como el "ganador de la arena" y se llevará una recompensa por su victoria.
-
-De la manera establecida, por cada metro cubierto de estela, el jugador obtendrá 10 puntos; por cada asesinato obtendrá 250 puntos y por ser ganador de la arena se obtendrá 500 puntos. La suma de todos estos valores al final de todas las rondas hará lo llamado como puntuación y quien tenga una mayor puntuación será el ganador de la partida.
-
+La puntuación estará formada por el porcentaje de aréa que tu zona de seguridad ocupe en el mapa. Cada vez que sales y vuelves de tu zona, se ocupa un porcentaje del mapa y este se irá añadiendo. Arriba a la derecha hay una tabla en la que se muestran los jugadores con porcentajes más altos durante la partida.
 
 #### Power-ups
 
-Death Race contará con varios Power-ups que harán más disfrutable y entretenidas las partidas. Estos Power-ups estarán distribuidos por el mapa de manera que cualquiera de los usuarios podrá cogerlos. Los Power-ups se podrán recoger y utilizar cuando el jugador crea oportuno, no siendo obligatorio ni automático su uso tras tocarlos.
-
-Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localización en el mapa. A su vez, se cambiarán de objetos cada que se acabe una ronda.
+No existe ninguna clase de Power-up, ni ningún otro tipo de objetos que puedan suponer una ventaja.
 
 #### Diseño de los niveles
 
-El juego dispondrá de 5 arenas (en versión definitiva se podrían generar mas) que aparecerán de forma aleatoria. Para que el jugador no sepa en ningún momento dónde se encuentran los Powerups o las trampas, se optará por que estas aparezcan de forma aleatoria por el mapa.
+Indistintamente de la partida, el área donde se juega siempre es igual, cambiando únicamente la zona de spawn de los jugadores, que pueden ser en la parte central, en los bordes del mapa o en una zona entre las dos primeras.
 
 #### Esquema de control
 
-Para Death Race, hemos elegido una distribución de teclado clásica. Al soportar dos jugadores en el mismo teclado, usamos las teclas QWEASD para controlar la moto 1 y sus power-ups, para el segundo jugador usaremos las teclas de cursor y las teclas ",", "." y "-" para las mismas acciones.
-
-Existirá la posibilidad de jugar usando un mando de control.
-
-Para el jugador 1:
-
-Botón	Acción
-S	Freno. Desacelera hasta la velocidad mínima, que se mantiene mientras la tecla siga pulsada.
-D	Al pulsar esta Tecla, la moto girará 90º hacia la derecha.
-A	Al pulsar esta Tecla, la moto girará 90º hacia la izquierda.
-Q	Al pulsar esta Tecla, se lanza el power-up almacenado en el primer slot.
-W	Al pulsar esta Tecla, se lanza el power-up almacenado en el segundo slot.
-E	Al pulsar esta Tecla, se lanza el power-up almacenado en el tercer slot.
-Para el jugador 2:
-
-Botón	Acción
-↓	Freno. Desacelera hasta la velocidad mínima, que se mantiene mientras la tecla siga pulsada.
-←	Al pulsar esta Tecla, la moto del segundo jugador girará 90º hacia la izquierda.
-→	Al pulsar esta Tecla, la moto del segundo jugador girará 90º hacia la derecha.
-,	Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la izquierda.
-.	Al pulsar esta Tecla, se cambiará la selección del Powerup del segundo jugador hacia la derecha.
--	Al pulsar esta Tecla, se usará el Powerup seleccionado por el segundo jugador.
+El control de Paper.io es muy sencillo. El cuadrado seguirá siempre al puntero del ratón (en el caso de móviles y tablets sigue al dedo). El cuadrado no se frenará ni reducirá su velocidad en ningún momento y para cambiar de dirección, se tendrá que mover el ratón hacia dónde se quiera ir. A parte de esto, permite que se usen W A S D y las flechas de control como sustitutos del ratón como controles.
 
 ## Estética e interfaz de usuario
 
-La estética general del videojuego será la de un arcade clásico, con gráficos PixelArt.
+La estética general del videojuego es minimalista, todo con gráficos vectoriales muy sencillos.
 
 ### Experiencia de usuario
 
@@ -139,5 +111,14 @@ El juego presentaría al usuario:
 
 #### Pantalla de Inicio
 
-Pantalla de inicio del videojuego, presenta el menú principal con las opciones para entrar a la lista de partidas, ver las puntuaciones, configurar el videojuego y salir de este.
+Pantalla de inicio del videojuego, presenta un pequeño menú que te permite elegir Skins, modo de juego, jugar a otros juegos de la saga .io, crear una "party", desafíos, publicidad y, en el centro, una caja donde escribir tu nick y el botón de jugar.
+
+#### Modos de juego
+
+A parte del modo clásico, hace poco se incorporaron dos nuevos modos llamados Small map y Fast speed, que la única diferencia que presentan frente al modo clásico es que en el primero el mapa es algo más pequeño mientras que en el segundo se duplica la velocidad a la que va el jugador.
+
+### Vistazo técnico
+
+
+
 
