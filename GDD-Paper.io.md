@@ -2,36 +2,26 @@
 
 ### Resumen del juego
 
-Paper.io es un juego arcade multijugador basado en la carrera de motos de luz (light cycles) que aparece en la película Tron en su edición clásica de 1982. Tomando como referencia este clásico del cine de videojuegos, el jugador conducirá una moto por una arena donde dejará a su paso una estela que funcionará como barrera para el resto de competidores, aunque está no será la única opción que se le presentará para poder alcanzar la victoria. En nuestra revisión hemos decidido añadir escenarios algo mas complejos, además de trampas y power-ups que permitirán al jugador aplicar ciertas estrategias a la hora de vencer a sus oponentes, mejorando la experiencia de juego.
+Paper.io es un juego arcade multijugador en el que el jugador conducirá una suerte de cubo por una área circular donde dejará a su paso una estela. El jugador parte de una zona inicial de su color y cada vez que regrese a su zona, todo el área interior de la estela dejada formará parte de su zona. El jugador podrá matar a otros jugadores cortando esa estela o eliminando por completo la zona de regreso.
 
-En Death Race hasta 4 jugadores se enfrentaran entre ellos a lo largo de varias rondas con el fin de ganar la copa del campeón. Se trata de un juego arcade competitivo online que estará disponible en ordenador. Circulamos a través del mapa de manera que dejamos estelas contra las que otros jugadores pueden chocar y morir.
+Las partidas suelen contar con unos 20 jugadores que se enfrentan entre ellos de manera continuada hasta que se es eliminado. Los servidores siempre están abiertos, de manera que los jugadores entran y abandonan la partida constantemente.
 
 ### Género
 
-El videojuego se podría clasificar dentro de los siguientes géneros:
-* **Arcade** es el principal género en que encaja el videojuego. Aspectos como su acción rápida, el ranking de jugadores junto con la puntuación más alta lo encajan principalmente dentro de esta categoría.
-* Por sus características de lucha a "muerte" entre los distintos jugadores presenta rasgos de **Beat'em up**.
-* Los powerups y trampas también dotan a este videojuego de un cierto carácter **Estratégico**, aunque es posible jugar el videojuego sin necesidad de estrategia alguna.
+El videojuego se podría clasificar dentro en el género de Arcade. Aspectos como su acción rápida, el ranking de jugadores junto con la puntuación más alta lo encajan principalmente dentro de esta categoría.
+
 
 ### Plataformas
 
-En principio, para la única plataforma para la que estaría sería ordenador.
+Existe tanto para ordenador como una aplicación móvil, lo que permite jugarlo en smartphones y tablets.
 
 ### Audiencia objetivo
 
-Este juego es de corte clásico, por lo que uno de sus sectores principales de juego son los jugadores veteranos, aquellos que se criaron con videojuegos de los 80 y 90 y las máquinas arcade. A su vez, su componente puramente online, lo hace un juego bastante apto para la gran franja de jugadores: las personas entre 16 y 24 años. Todos los jugadores que disfruten de los arcades más clásicos disfrutarán de este juego.
+Al ser un juego muy sencillo, de partidas rápidas y que fue popularizado por Youtubers y entregas anteriores como Slither.io y Agar.io, el público principal de este juego son niños de entre 6 y 12 años.
 
 ### Historia y personajes
 
-En el planeta de Vumex, existía un problema de superpoblación en los barrios bajos. La gente vivía en la pobreza y dentro de los suburbios había muchos robos y delincuencia. Para acabar con este problema y poder hacer ingreso con los necesitados, la élite de Vumex ideó un deporte extremo en el que se matarían entre ellos. Este juego se nombró Death Race.
-
-El juego consistía en elegir entre 2 y 4 pilotos, en función del precio de la entrada (a más pilotos, más cara); y que compitan en un circuito cerrado dejando estelas de luz por donde han circulado. Los participantes visten un traje especial que les vuelve fotosensibles, por lo que al pasar por una de las estelas de luz, el piloto muere en el juego.
-
-Cuando sólo queda un piloto, éste es declarado como el ganador de la ronda. Lo que esto supone es que sigue estando en las siguientes rondas hasta que fallece. Desde que se empezó la primera ronda, Death Race no se ha cerrado, está en un continuo entrar y salir de conductores.
-
-El juego se volvió tan popular que comenzaron a venir desde otros planetas para ver esta competición a muerte. La superpoblación consiguió controlarse y ahora se recompensa a la familia de cada piloto que participa con dinero en función de cuántas rondas dure.
-
-El jugador representa uno de estos pilotos que han encontrado en el juego su medio de vida.
+Este juego no tiene historia. Se comienza con una pantalla en la que escribes tu nick durante la partida y empieza la misma. No hay ningún tipo de diálogo, historia de trasfondo o personajes.
 
 ## Jugabilidad, Gameplay
 
