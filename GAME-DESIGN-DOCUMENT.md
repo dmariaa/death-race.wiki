@@ -105,6 +105,7 @@ De la manera establecida, por cada metro cubierto de estela, el jugador obtendr�
 *Nota*: todos estos valores son relativos y se cambiarán (si fuera necesario) en función de la longitud de los escenarios, la dificultad (o facilidad) para derrotar y diferentes valores para dar una jugabilidad más justa y equilibrada.
 
 #### Power-ups
+
 Death Race contará con varios Power-ups que harán más disfrutable y entretenidas las partidas. Estos Power-ups estarán distribuidos por el mapa de manera que cualquiera de los usuarios podrá cogerlos. Los Power-ups se podrán recoger y utilizar cuando el jugador crea oportuno, no siendo obligatorio ni automático su uso tras tocarlos.
 
 Los Power-ups, como ya se ha dicho, no serán aleatorios, aunque sí su localización en el mapa. A su vez, se cambiarán de objetos cada que se acabe una ronda.
