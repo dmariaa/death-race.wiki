@@ -1,4 +1,4 @@
-### Flujo básico de trabajo basado en Git-Flow
+#  Flujo básico de trabajo basado en Git-Flow
 
 1.- Descargar el repositorio (solo la primera vez, para tener el repositorio)
 
