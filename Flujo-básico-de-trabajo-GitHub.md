@@ -6,9 +6,10 @@
 > git clone git@github.com:dmariaa/death-race.git
 ```
 
-2.- Crear una rama para la nueva funcionalidad partiendo de la rama master
+2.- Crear una rama para la nueva funcionalidad partiendo de la ULTIMA rama master
 
 ```console
+> git pull origin master
 > git checkout -b nombre-nueva-funcionalidad master
 ```
 
